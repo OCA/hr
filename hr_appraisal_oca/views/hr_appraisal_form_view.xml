@@ -46,7 +46,7 @@
                             class="oe_stat_button"
                             name="action_open_employee_appraisals"
                             groups="hr.group_hr_user"
-                            icon="fa-th-large"
+                            icon="view_module"
                             type="object"
                             invisible="employee_appraisal_count &lt; 2 or not employee_id"
                         >
@@ -150,7 +150,7 @@
                                                     class="btn btn-light"
                                                     name="action_publish_employee_feedback"
                                                     type="object"
-                                                    icon="fa-circle-o"
+                                                    icon="circle"
                                                     invisible="employee_feedback_published or (state == '1_new' and employee_user_id == uid)"
                                                 >
                                                     <field
@@ -163,7 +163,8 @@
                                                     class="btn btn-light"
                                                     name="action_publish_employee_feedback"
                                                     type="object"
-                                                    icon="fa-check-circle"
+                                                    icon="check_circle"
+                                                    icon_class="oi-filled"
                                                     invisible="not employee_feedback_published or (state == '1_new' and employee_user_id == uid)"
                                                 >
                                                     <field
@@ -228,7 +229,7 @@
                                                     style="background-color: #e7e9ed; border-color: #e7e9ed; color: #66598f;"
                                                     name="action_publish_manager_feedback"
                                                     type="object"
-                                                    icon="fa-circle-o"
+                                                    icon="circle"
                                                     invisible="manager_feedback_published or not can_see_manager_publish"
                                                 >
                                                     <field
@@ -242,7 +243,8 @@
                                                     style="background-color: #e7e9ed; border-color: #e7e9ed; color: #66598f;"
                                                     name="action_publish_manager_feedback"
                                                     type="object"
-                                                    icon="fa-check-circle"
+                                                    icon="check_circle"
+                                                    icon_class="oi-filled"
                                                     invisible="not manager_feedback_published or not can_see_manager_publish"
                                                 >
                                                     <field
@@ -389,11 +391,11 @@
                     date="date_close"
                 />
                 <separator />
-                <group expand="0" string="Group By">
+                <group>
                     <filter
                         string="Employee"
                         name="employee"
-                        icon="fa-user"
+                        icon="person"
                         domain="[]"
                         context="{'group_by': 'employee_id',
                             'no_create': True,
@@ -491,21 +493,21 @@
     <record id="hr_appraisal_action_form" model="ir.actions.act_window">
         <field name="name">Appraisals</field>
         <field name="res_model">hr.appraisal</field>
-        <field name="view_id" ref="hr_appraisal_search_view" />
+        <field name="search_view_id" ref="hr_appraisal_search_view" />
         <field name='view_mode'>kanban,list,form</field>
     </record>
     <menuitem
         id="menu_hr_appraisal_root"
         name="Appraisals"
         web_icon="hr_appraisal_oca,static/description/icon.png"
-        groups="hr_appraisal_oca.group_appraisal_user"
+        groups="base.group_user"
     />
     <menuitem
         id="menu_hr_appraisal"
         name="Appraisals"
         parent="menu_hr_appraisal_root"
         action="hr_appraisal_action_form"
-        groups="hr_appraisal_oca.group_appraisal_user"
+        groups="base.group_user"
     />
     <menuitem
         id="menu_hr_appraisal_configuration"

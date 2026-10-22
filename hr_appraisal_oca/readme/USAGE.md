@@ -84,6 +84,8 @@ button appears.
 Settings > Users & Companies > Users and select the desired user. In the Access tab, you
 will find the Appraisal Permissions section. The following user types are available:
 
+- Internal users without an appraisal role can read their own appraisals unless marked
+  **Visible to managers**.
 - User: Can access their own appraisals and complete evaluations of their direct and
   indirect reporting employees.
 - Human resources officer: Has full access to all appraisals and settings, and can
