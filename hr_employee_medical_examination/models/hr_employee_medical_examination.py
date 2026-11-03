@@ -1,8 +1,6 @@
 # Copyright 2019 Creu Blanca
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
-import datetime
-
 from odoo import api, fields, models
 
 
@@ -43,7 +41,9 @@ class HrEmployeeMedicalExamination(models.Model):
         tracking=True,
     )
 
-    year = fields.Char(default=lambda r: str(datetime.date.today().year))
+    year = fields.Char(
+        default=lambda self: str(fields.Date.today().year),
+    )
 
     note = fields.Text(tracking=True)
 

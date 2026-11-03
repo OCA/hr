@@ -1,8 +1,6 @@
 # Copyright 2019 Creu Blanca
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
-from datetime import date
-
 from odoo import fields, models
 
 
@@ -12,7 +10,7 @@ class WizardGenerateMedicalExamination(models.TransientModel):
 
     name = fields.Char(required=True, string="Examination Name")
     year = fields.Char(
-        default=lambda r: str(date.today().year),
+        default=lambda self: str(fields.Date.today().year),
     )
 
     employee_ids = fields.Many2many(comodel_name="hr.employee", string="Employees")
@@ -59,12 +57,13 @@ class WizardGenerateMedicalExamination(models.TransientModel):
         }
 
     def create_medical_examinations(self):
-        exams = self.env["hr.employee.medical.examination"]
-        for form in self:
-            for employee in form.employee_ids:
-                exams |= self.env["hr.employee.medical.examination"].create(
-                    form._create_examination_vals(employee)
-                )
+        exams = self.env["hr.employee.medical.examination"].create(
+            [
+                form._create_examination_vals(employee)
+                for form in self
+                for employee in form.employee_ids
+            ]
+        )
         result = self.env["ir.actions.act_window"]._for_xml_id(
             "hr_employee_medical_examination.hr_employee_medical_examination_act_window"
         )

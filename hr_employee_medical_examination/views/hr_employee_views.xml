@@ -17,13 +17,26 @@
         <field name="inherit_id" ref="hr.view_employee_form" />
         <field name="arch" type="xml">
             <div name="button_box" position="inside">
-                <field name="can_see_examinations_button" invisible="1" />
                 <button
                     name="%(act_medical_examination_employee)d"
                     class="oe_stat_button"
-                    icon="fa-medkit"
+                    icon="medical_services"
                     type="action"
-                    invisible="not can_see_examinations_button"
+                    groups="!hr.group_hr_manager"
+                    invisible="user_id != uid"
+                >
+                    <field
+                        name="medical_examination_count"
+                        widget="statinfo"
+                        string="Medical Examinations"
+                    />
+                </button>
+                <button
+                    name="%(act_medical_examination_employee)d"
+                    class="oe_stat_button"
+                    icon="medical_services"
+                    type="action"
+                    groups="hr.group_hr_manager"
                 >
                     <field
                         name="medical_examination_count"
