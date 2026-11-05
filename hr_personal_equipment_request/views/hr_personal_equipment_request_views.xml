@@ -33,7 +33,7 @@
                         <button
                             name="action_open_personal_equipment"
                             type="object"
-                            icon="fa-briefcase"
+                            icon="work"
                             invisible="allocations_count == 0"
                         >
                             <field

@@ -11,7 +11,7 @@
                 <button
                     name="action_open_equipment_request"
                     type="object"
-                    icon="fa-hand-o-up"
+                    icon="assignment"
                     invisible="equipment_request_count == 0"
                 >
                     <field
@@ -23,7 +23,7 @@
                 <button
                     name="action_open_personal_equipment"
                     type="object"
-                    icon="fa-briefcase"
+                    icon="work"
                     invisible="personal_equipment_count == 0"
                 >
                     <field
