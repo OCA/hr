@@ -9,7 +9,7 @@ class IrAttachment(models.Model):
 
     def _can_return_content(self, field_name=None, access_token=None):
         if (
-            self.res_model == "hr.employee"
+            self.sudo().res_model == "hr.employee"
             and self.res_id
             and self.res_id in self.env.user.employee_ids.ids
         ):

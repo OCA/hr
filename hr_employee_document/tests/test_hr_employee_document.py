@@ -151,3 +151,31 @@ class TestHrEmployeeDocument(BaseCommon):
             ._compute_domain("hr.employee")
         )
         self.assertIsNotNone(domain)
+
+    def test_public_attachment_served_to_public_user(self):
+        """Public attachments (e.g. website images) must stay readable by the
+        public user: the override must not raise AccessError before super()."""
+        attachment = (
+            self.env["ir.attachment"]
+            .sudo()
+            .create(
+                [
+                    {
+                        "name": "banner.png",
+                        "datas": base64.b64encode(b"My image"),
+                        "public": True,
+                    }
+                ]
+            )
+        )
+        public_user = self.env.ref("base.public_user")
+        attachment = attachment.with_user(public_user)
+        attachment.invalidate_recordset(["res_model", "res_id"])
+        self.assertTrue(attachment._can_return_content())
+
+    @users("test-user-1")
+    def test_own_employee_document_content(self):
+        attachment = self._create_attachment(self.env.user.employee_id)
+        attachment = attachment.with_user(self.env.user)
+        attachment.invalidate_recordset(["res_model", "res_id"])
+        self.assertTrue(attachment._can_return_content())
