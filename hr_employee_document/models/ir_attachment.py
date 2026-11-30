@@ -8,10 +8,14 @@ class IrAttachment(models.Model):
     _inherit = "ir.attachment"
 
     def _can_return_content(self, field_name=None, access_token=None):
+        # Read the fields with sudo, like the core implementation: users without
+        # read access on ir.attachment (e.g. the public user serving website
+        # images) must reach super(), which allows public attachments.
+        attachment_sudo = self.sudo().with_context(prefetch_fields=False)
         if (
-            self.res_model == "hr.employee"
-            and self.res_id
-            and self.res_id in self.env.user.employee_ids.ids
+            attachment_sudo.res_model == "hr.employee"
+            and attachment_sudo.res_id
+            and attachment_sudo.res_id in self.env.user.sudo().employee_ids.ids
         ):
             return True
         return super()._can_return_content(field_name, access_token)
