@@ -169,14 +169,13 @@ class TestHrEmployeeDocument(BaseCommon):
             )
         )
         public_user = self.env.ref("base.public_user")
-        record = (
-            self.env["ir.binary"]
-            .with_user(public_user)
-            ._find_record(res_model="ir.attachment", res_id=attachment.id, field="raw")
-        )
-        self.assertEqual(record, attachment)
+        attachment = attachment.with_user(public_user)
+        attachment.invalidate_recordset(["res_model", "res_id"])
+        self.assertTrue(attachment._can_return_content())
 
     @users("test-user-1")
     def test_own_employee_document_content(self):
         attachment = self._create_attachment(self.env.user.employee_id)
-        self.assertTrue(attachment.with_user(self.env.user)._can_return_content())
+        attachment = attachment.with_user(self.env.user)
+        attachment.invalidate_recordset(["res_model", "res_id"])
+        self.assertTrue(attachment._can_return_content())
