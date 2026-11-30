@@ -82,6 +82,11 @@ msgid "Procurement Group"
 msgstr ""
 
 #. module: hr_personal_equipment_stock
+#: model:ir.model.fields,field_description:hr_personal_equipment_stock.field_hr_personal_equipment__lot_ids
+msgid "Serial Numbers"
+msgstr ""
+
+#. module: hr_personal_equipment_stock
 #: model:ir.model.fields,field_description:hr_personal_equipment_stock.field_hr_personal_equipment__skip_procurement
 msgid "Skip Procurement"
 msgstr ""
