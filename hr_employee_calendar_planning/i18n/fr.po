@@ -111,6 +111,7 @@ msgstr "La date de fin doit être postérieure à la date de début"
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_version__display_name
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_resource_calendar__display_name
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_resource_mixin__display_name
+#: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_resource_resource__display_name
 msgid "Display Name"
 msgstr "Nom affiché"
 
@@ -166,6 +167,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_version__id
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_resource_calendar__id
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_resource_mixin__id
+#: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_resource_resource__id
 msgid "ID"
 msgstr ""
 
@@ -233,6 +235,11 @@ msgstr ""
 #: model:ir.model,name:hr_employee_calendar_planning.model_resource_calendar
 msgid "Resource Working Time"
 msgstr "Horaire de travail de la ressource"
+
+#. module: hr_employee_calendar_planning
+#: model:ir.model,name:hr_employee_calendar_planning.model_resource_resource
+msgid "Resources"
+msgstr ""
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee_calendar__date_start
