@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="hr_remote_work_request_view_form" model="ir.ui.view">
+        <field name="name">hr.remote.work.request.form</field>
+        <field name="model">hr.remote.work.request</field>
+        <field name="arch" type="xml">
+            <form string="Remote Work Request">
+                <header>
+                    <button
+                        name="action_approve"
+                        type="object"
+                        string="Approve"
+                        class="oe_highlight"
+                        invisible="state != 'pending'"
+                        groups="hr_remote_work_request.group_remote_work_request_manager"
+                    />
+                    <button
+                        name="action_refuse"
+                        type="object"
+                        string="Refuse"
+                        invisible="state != 'pending'"
+                        groups="hr_remote_work_request.group_remote_work_request_manager"
+                    />
+                    <button
+                        name="action_cancel"
+                        type="object"
+                        string="Cancel Request"
+                        invisible="state != 'pending' or not id"
+                        confirm="Are you sure you want to cancel this request?"
+                    />
+                    <button
+                        name="action_cancel"
+                        type="object"
+                        string="Cancel Request"
+                        invisible="state != 'approved'"
+                        confirm="Are you sure you want to cancel this request?"
+                        groups="hr_remote_work_request.group_remote_work_request_manager"
+                    />
+                    <button
+                        name="action_reset_to_pending"
+                        type="object"
+                        string="Reset to Pending"
+                        invisible="state not in ('refused', 'cancelled')"
+                        groups="hr_remote_work_request.group_remote_work_request_manager"
+                    />
+                    <field
+                        name="state"
+                        widget="statusbar"
+                        statusbar_visible="pending,approved"
+                    />
+                </header>
+                <sheet>
+                    <widget
+                        name="web_ribbon"
+                        title="Refused"
+                        bg_color="text-bg-danger"
+                        invisible="state != 'refused'"
+                    />
+                    <widget
+                        name="web_ribbon"
+                        title="Cancelled"
+                        bg_color="text-bg-secondary"
+                        invisible="state != 'cancelled'"
+                    />
+                    <group>
+                        <group>
+                            <field
+                                name="employee_id"
+                                readonly="state != 'pending'"
+                                groups="hr_remote_work_request.group_remote_work_request_manager"
+                            />
+                            <field
+                                name="employee_id"
+                                readonly="1"
+                                groups="!hr_remote_work_request.group_remote_work_request_manager"
+                            />
+                            <field name="department_id" />
+                            <field
+                                name="company_id"
+                                groups="base.group_multi_company"
+                            />
+                        </group>
+                        <group>
+                            <label for="date_from" string="Dates" />
+                            <div class="o_row">
+                                <field
+                                    name="date_from"
+                                    widget="daterange"
+                                    options="{'end_date_field': 'date_to'}"
+                                    readonly="state != 'pending'"
+                                />
+                                <field
+                                    name="date_to"
+                                    invisible="1"
+                                    readonly="state != 'pending'"
+                                />
+                            </div>
+                            <field name="number_of_days" />
+                        </group>
+                    </group>
+                    <group>
+                        <field name="name" readonly="state != 'pending'" />
+                    </group>
+                    <group invisible="not decision_user_id">
+                        <group>
+                            <field name="decision_user_id" />
+                            <field name="decision_date" />
+                        </group>
+                    </group>
+                </sheet>
+                <div class="oe_chatter">
+                    <field name="message_follower_ids" />
+                    <field name="activity_ids" />
+                    <field name="message_ids" />
+                </div>
+            </form>
+        </field>
+    </record>
+    <record id="hr_remote_work_request_view_tree" model="ir.ui.view">
+        <field name="name">hr.remote.work.request.tree</field>
+        <field name="model">hr.remote.work.request</field>
+        <field name="arch" type="xml">
+            <tree
+                decoration-warning="state == 'pending'"
+                decoration-success="state == 'approved'"
+                decoration-danger="state == 'refused'"
+                decoration-muted="state == 'cancelled'"
+                sample="1"
+            >
+                <field name="employee_id" widget="many2one_avatar_employee" />
+                <field name="department_id" optional="show" />
+                <field name="date_from" />
+                <field name="date_to" />
+                <field name="number_of_days" sum="Total" optional="show" />
+                <field name="name" />
+                <field name="decision_user_id" optional="hide" />
+                <field name="decision_date" optional="hide" />
+                <field
+                    name="company_id"
+                    groups="base.group_multi_company"
+                    optional="hide"
+                />
+                <field
+                    name="state"
+                    widget="badge"
+                    decoration-warning="state == 'pending'"
+                    decoration-success="state == 'approved'"
+                    decoration-danger="state == 'refused'"
+                    decoration-muted="state == 'cancelled'"
+                />
+                <button
+                    name="action_approve"
+                    type="object"
+                    string="Approve"
+                    icon="fa-thumbs-up"
+                    class="text-success"
+                    invisible="state != 'pending'"
+                    groups="hr_remote_work_request.group_remote_work_request_manager"
+                />
+                <button
+                    name="action_refuse"
+                    type="object"
+                    string="Refuse"
+                    icon="fa-times"
+                    class="text-danger"
+                    invisible="state != 'pending'"
+                    groups="hr_remote_work_request.group_remote_work_request_manager"
+                />
+            </tree>
+        </field>
+    </record>
+    <record id="hr_remote_work_request_view_calendar" model="ir.ui.view">
+        <field name="name">hr.remote.work.request.calendar</field>
+        <field name="model">hr.remote.work.request</field>
+        <field name="arch" type="xml">
+            <calendar
+                string="Remote Work Requests"
+                date_start="date_from"
+                date_stop="date_to"
+                color="color"
+                mode="month"
+                quick_create="0"
+                event_open_popup="1"
+            >
+                <field name="employee_id" filters="1" />
+                <field name="name" />
+                <field name="state" />
+            </calendar>
+        </field>
+    </record>
+    <record id="hr_remote_work_request_view_search" model="ir.ui.view">
+        <field name="name">hr.remote.work.request.search</field>
+        <field name="model">hr.remote.work.request</field>
+        <field name="arch" type="xml">
+            <search string="Remote Work Requests">
+                <field name="employee_id" />
+                <field name="department_id" operator="child_of" />
+                <field name="name" />
+                <filter
+                    name="filter_pending"
+                    string="Pending"
+                    domain="[('state', '=', 'pending')]"
+                />
+                <filter
+                    name="filter_approved"
+                    string="Approved"
+                    domain="[('state', '=', 'approved')]"
+                />
+                <filter
+                    name="filter_refused"
+                    string="Refused"
+                    domain="[('state', '=', 'refused')]"
+                />
+                <filter
+                    name="filter_cancelled"
+                    string="Cancelled"
+                    domain="[('state', '=', 'cancelled')]"
+                />
+                <separator />
+                <filter
+                    name="filter_active"
+                    string="Not Cancelled"
+                    domain="[('state', '!=', 'cancelled')]"
+                />
+                <separator />
+                <filter name="filter_date_from" string="Date" date="date_from" />
+                <group expand="0" string="Group By">
+                    <filter
+                        name="groupby_employee"
+                        string="Employee"
+                        context="{'group_by': 'employee_id'}"
+                    />
+                    <filter
+                        name="groupby_department"
+                        string="Department"
+                        context="{'group_by': 'department_id'}"
+                    />
+                    <filter
+                        name="groupby_state"
+                        string="Status"
+                        context="{'group_by': 'state'}"
+                    />
+                    <filter
+                        name="groupby_date_from"
+                        string="Date"
+                        context="{'group_by': 'date_from'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="action_hr_remote_work_request" model="ir.actions.act_window">
+        <field name="name">Remote Work Requests</field>
+        <field name="res_model">hr.remote.work.request</field>
+        <field name="view_mode">calendar,tree,form</field>
+        <field name="search_view_id" ref="hr_remote_work_request_view_search" />
+        <field name="context">{'search_default_filter_active': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                No remote work requests yet
+            </p>
+            <p>
+                Employees request remote work days from their profile.
+            </p>
+        </field>
+    </record>
+    <record id="action_hr_remote_work_request_my" model="ir.actions.act_window">
+        <field name="name">My Remote Work Requests</field>
+        <field name="res_model">hr.remote.work.request</field>
+        <field name="view_mode">tree,calendar,form</field>
+        <field name="search_view_id" ref="hr_remote_work_request_view_search" />
+        <field name="domain">[('employee_id.user_id', '=', uid)]</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Request a remote work day
+            </p>
+        </field>
+    </record>
+    <record id="action_hr_remote_work_request_new" model="ir.actions.act_window">
+        <field name="name">Request Remote Work</field>
+        <field name="res_model">hr.remote.work.request</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+    <menuitem
+        id="menu_hr_remote_work_request"
+        name="Remote Work Requests"
+        parent="hr.hr_menu_hr_reports"
+        action="action_hr_remote_work_request"
+        groups="base.group_user"
+        sequence="20"
+    />
+</odoo>

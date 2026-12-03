@@ -1,0 +1,460 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* hr_remote_work_request
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: hr_remote_work_request
+#. odoo-python
+#: code:addons/hr_remote_work_request/models/hr_remote_work_request.py:0
+#, python-format
+msgid ""
+"%(employee)s already has a remote work request from %(date_from)s to "
+"%(date_to)s."
+msgstr "%(employee)s ya tiene una solicitud de teletrabajo del %(date_from)s al %(date_to)s."
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__message_needaction
+msgid "Action Needed"
+msgstr "Acción requerida"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__activity_ids
+msgid "Activities"
+msgstr "Actividades"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Decoración de Actividad de Excepción"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__activity_state
+msgid "Activity State"
+msgstr "Estado de la actividad"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Icono de tipo de actvidad"
+
+#. module: hr_remote_work_request
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_form
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_tree
+msgid "Approve"
+msgstr "Aprobar"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields.selection,name:hr_remote_work_request.selection__hr_remote_work_request__state__approved
+#: model:mail.message.subtype,name:hr_remote_work_request.mt_remote_work_request_approved
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_search
+msgid "Approved"
+msgstr "Aprobada"
+
+#. module: hr_remote_work_request
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_form
+msgid "Are you sure you want to cancel this request?"
+msgstr "¿Seguro que quiere cancelar esta solicitud?"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__message_attachment_count
+msgid "Attachment Count"
+msgstr "Número de archivos adjuntos"
+
+#. module: hr_remote_work_request
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_form
+msgid "Cancel Request"
+msgstr "Cancelar solicitud"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields.selection,name:hr_remote_work_request.selection__hr_remote_work_request__state__cancelled
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_form
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_search
+msgid "Cancelled"
+msgstr "Cancelada"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__color
+msgid "Color"
+msgstr "Color"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__company_id
+msgid "Company"
+msgstr "Compañía"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__create_date
+msgid "Created on"
+msgstr "Creado el"
+
+#. module: hr_remote_work_request
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_search
+msgid "Date"
+msgstr "Fecha"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__date_from
+msgid "Date From"
+msgstr "Fecha desde"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__date_to
+msgid "Date To"
+msgstr "Fecha hasta"
+
+#. module: hr_remote_work_request
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_form
+msgid "Dates"
+msgstr "Fechas"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__number_of_days
+msgid "Days"
+msgstr "Días"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__decision_user_id
+msgid "Decided By"
+msgstr "Decidida por"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__decision_date
+msgid "Decided On"
+msgstr "Decidida el"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__department_id
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_search
+msgid "Department"
+msgstr "Departamento"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__display_name
+msgid "Display Name"
+msgstr "Nombre para mostrar"
+
+#. module: hr_remote_work_request
+#: model:ir.model,name:hr_remote_work_request.model_hr_employee
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__employee_id
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_search
+msgid "Employee"
+msgstr "Empleado"
+
+#. module: hr_remote_work_request
+#: model_terms:ir.actions.act_window,help:hr_remote_work_request.action_hr_remote_work_request
+msgid "Employees request remote work days from their profile."
+msgstr "Los empleados solicitan días de teletrabajo desde su perfil."
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__message_follower_ids
+msgid "Followers"
+msgstr "Seguidores"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Seguidores (Contactos)"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,help:hr_remote_work_request.field_hr_remote_work_request__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Icono de Font Awesome p. ej. fa-tasks"
+
+#. module: hr_remote_work_request
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_search
+msgid "Group By"
+msgstr "Agrupar por"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__has_message
+msgid "Has Message"
+msgstr "Tiene un mensaje"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__id
+msgid "ID"
+msgstr "ID"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__activity_exception_icon
+msgid "Icon"
+msgstr "Icono"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,help:hr_remote_work_request.field_hr_remote_work_request__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Icono para indicar una actividad de excepción."
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,help:hr_remote_work_request.field_hr_remote_work_request__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Si está marcada, hay nuevos mensajes que requieren su atención."
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,help:hr_remote_work_request.field_hr_remote_work_request__message_has_error
+#: model:ir.model.fields,help:hr_remote_work_request.field_hr_remote_work_request__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Si está marcada, algunos mensajes tienen error de envío."
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__message_is_follower
+msgid "Is Follower"
+msgstr "Es un seguidor"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__write_date
+msgid "Last Updated on"
+msgstr "Última actualización el"
+
+#. module: hr_remote_work_request
+#: model:res.groups,name:hr_remote_work_request.group_remote_work_request_manager
+msgid "Manager"
+msgstr "Responsable"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__message_has_error
+msgid "Message Delivery error"
+msgstr "Error de envío de mensaje"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__message_ids
+msgid "Messages"
+msgstr "Mensajes"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Fecha límite de mi actividad"
+
+#. module: hr_remote_work_request
+#: model:ir.actions.act_window,name:hr_remote_work_request.action_hr_remote_work_request_my
+msgid "My Remote Work Requests"
+msgstr "Mis solicitudes de teletrabajo"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Fecha límite de la siguiente actividad"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__activity_summary
+msgid "Next Activity Summary"
+msgstr "Resumen de la siguiente actividad"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__activity_type_id
+msgid "Next Activity Type"
+msgstr "Tipo de la siguiente actividad"
+
+#. module: hr_remote_work_request
+#: model_terms:ir.actions.act_window,help:hr_remote_work_request.action_hr_remote_work_request
+msgid "No remote work requests yet"
+msgstr "Todavía no hay solicitudes de teletrabajo"
+
+#. module: hr_remote_work_request
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_search
+msgid "Not Cancelled"
+msgstr "No canceladas"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Número de acciones"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__message_has_error_counter
+msgid "Number of errors"
+msgstr "Número de errores"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,help:hr_remote_work_request.field_hr_remote_work_request__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Número de mensajes que requieren una acción"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,help:hr_remote_work_request.field_hr_remote_work_request__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Número de mensajes con error de envío"
+
+#. module: hr_remote_work_request
+#. odoo-python
+#: code:addons/hr_remote_work_request/models/hr_remote_work_request.py:0
+#, python-format
+msgid "Only pending requests can be modified."
+msgstr "Solo se pueden modificar las solicitudes pendientes."
+
+#. module: hr_remote_work_request
+#. odoo-python
+#: code:addons/hr_remote_work_request/models/hr_remote_work_request.py:0
+#, python-format
+msgid "Only remote work managers can perform this operation."
+msgstr "Solo los responsables de teletrabajo pueden realizar esta operación."
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields.selection,name:hr_remote_work_request.selection__hr_remote_work_request__state__pending
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_search
+msgid "Pending"
+msgstr "Pendiente"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__name
+msgid "Reason"
+msgstr "Motivo"
+
+#. module: hr_remote_work_request
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_form
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_tree
+msgid "Refuse"
+msgstr "Rechazar"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields.selection,name:hr_remote_work_request.selection__hr_remote_work_request__state__refused
+#: model:mail.message.subtype,name:hr_remote_work_request.mt_remote_work_request_refused
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_form
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_search
+msgid "Refused"
+msgstr "Rechazada"
+
+#. module: hr_remote_work_request
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.res_users_view_form_profile
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.view_employee_form
+msgid "Remote Work"
+msgstr "Teletrabajo"
+
+#. module: hr_remote_work_request
+#: model:ir.model,name:hr_remote_work_request.model_hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_employee__remote_work_request_ids
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_form
+msgid "Remote Work Request"
+msgstr "Solicitud de teletrabajo"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_employee__remote_work_request_count
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_res_users__remote_work_request_count
+msgid "Remote Work Request Count"
+msgstr "Número de solicitudes de teletrabajo"
+
+#. module: hr_remote_work_request
+#: model:ir.actions.act_window,name:hr_remote_work_request.action_hr_remote_work_request
+#: model:ir.module.category,name:hr_remote_work_request.module_category_remote_work_request
+#: model:ir.ui.menu,name:hr_remote_work_request.menu_hr_remote_work_request
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_calendar
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_search
+msgid "Remote Work Requests"
+msgstr "Solicitudes de teletrabajo"
+
+#. module: hr_remote_work_request
+#: model:mail.message.subtype,description:hr_remote_work_request.mt_remote_work_request_approved
+msgid "Remote work request approved"
+msgstr "Solicitud de teletrabajo aprobada"
+
+#. module: hr_remote_work_request
+#: model:mail.message.subtype,description:hr_remote_work_request.mt_remote_work_request_refused
+msgid "Remote work request refused"
+msgstr "Solicitud de teletrabajo rechazada"
+
+#. module: hr_remote_work_request
+#: model:ir.actions.act_window,name:hr_remote_work_request.action_hr_remote_work_request_new
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.res_users_view_form_profile
+msgid "Request Remote Work"
+msgstr "Solicitar teletrabajo"
+
+#. module: hr_remote_work_request
+#: model_terms:ir.actions.act_window,help:hr_remote_work_request.action_hr_remote_work_request_my
+msgid "Request a remote work day"
+msgstr "Solicite un día de teletrabajo"
+
+#. module: hr_remote_work_request
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_form
+msgid "Reset to Pending"
+msgstr "Volver a pendiente"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__activity_user_id
+msgid "Responsible User"
+msgstr "Usuario responsable"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Error de envío del SMS"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,field_description:hr_remote_work_request.field_hr_remote_work_request__state
+msgid "State"
+msgstr "Estado"
+
+#. module: hr_remote_work_request
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_search
+msgid "Status"
+msgstr "Estado"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,help:hr_remote_work_request.field_hr_remote_work_request__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Estado basado en actividades\n"
+"De retraso: la fecha límite ya ha pasado\n"
+"Hoy: la fecha límite es hoy\n"
+"Planificada: actividades futuras."
+
+#. module: hr_remote_work_request
+#. odoo-python
+#: code:addons/hr_remote_work_request/models/hr_remote_work_request.py:0
+#, python-format
+msgid "The end date cannot be earlier than the start date."
+msgstr "La fecha de fin no puede ser anterior a la fecha de inicio."
+
+#. module: hr_remote_work_request
+#: model:res.groups,comment:hr_remote_work_request.group_remote_work_request_manager
+msgid ""
+"The user sees the remote work requests of all employees and approves or "
+"refuses them."
+msgstr "El usuario ve las solicitudes de teletrabajo de todos los empleados y las aprueba o rechaza."
+
+#. module: hr_remote_work_request
+#. odoo-python
+#: code:addons/hr_remote_work_request/models/hr_remote_work_request.py:0
+#, python-format
+msgid "This action is not allowed in the current state of the request."
+msgstr "Esta acción no está permitida en el estado actual de la solicitud."
+
+#. module: hr_remote_work_request
+#: model_terms:ir.ui.view,arch_db:hr_remote_work_request.hr_remote_work_request_view_tree
+msgid "Total"
+msgstr "Total"
+
+#. module: hr_remote_work_request
+#: model:ir.model.fields,help:hr_remote_work_request.field_hr_remote_work_request__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Tipo de actividad de excepción en el registro."
+
+#. module: hr_remote_work_request
+#: model:ir.model,name:hr_remote_work_request.model_res_users
+msgid "User"
+msgstr "Usuario"
