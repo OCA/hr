@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_employee_form" model="ir.ui.view">
+        <field name="name">hr.employee.form - hr_remote_work_request</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//div[@name='button_box']" position="inside">
+                <button
+                    name="action_open_remote_work_requests"
+                    type="object"
+                    class="oe_stat_button"
+                    icon="fa-home"
+                    groups="hr_remote_work_request.group_remote_work_request_manager"
+                >
+                    <field
+                        name="remote_work_request_count"
+                        widget="statinfo"
+                        string="Remote Work"
+                    />
+                </button>
+            </xpath>
+        </field>
+    </record>
+</odoo>

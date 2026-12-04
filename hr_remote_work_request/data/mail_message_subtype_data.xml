@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="mt_remote_work_request_approved" model="mail.message.subtype">
+        <field name="name">Approved</field>
+        <field name="res_model">hr.remote.work.request</field>
+        <field name="default" eval="True" />
+        <field name="description">Remote work request approved</field>
+    </record>
+    <record id="mt_remote_work_request_refused" model="mail.message.subtype">
+        <field name="name">Refused</field>
+        <field name="res_model">hr.remote.work.request</field>
+        <field name="default" eval="True" />
+        <field name="description">Remote work request refused</field>
+    </record>
+</odoo>
