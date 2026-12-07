@@ -4,32 +4,33 @@ from odoo.tools.misc import submap
 
 
 class TestEmployeeSecondLastname(TransactionCase):
-    def setUp(self):
-        super().setUp()
-        self.env["ir.config_parameter"].sudo().set_param(
+    @classmethod
+    def setUpClass(cls):
+        super().setUpClass()
+        cls.env["ir.config_parameter"].sudo().set_str(
             "employee_names_order", "first_last"
         )
-        self.employee_model = self.env["hr.employee"]
+        cls.employee_model = cls.env["hr.employee"]
 
         # Create 3 employees to concatenate the firstname and lastnames
         # in name_related
-        self.employee1_id = self.employee_model.create(
+        cls.employee1_id = cls.employee_model.create(
             {"firstname": "Manuel", "lastname": "Fernandez", "lastname2": "Gonzalez"}
         )
-        self.employee2_id = self.employee_model.create(
+        cls.employee2_id = cls.employee_model.create(
             {"firstname": "Jean-Pierre", "lastname": "Carnaud"}
         )
-        self.employee3_id = self.employee_model.create(
+        cls.employee3_id = cls.employee_model.create(
             {"firstname": "Jenssens", "lastname": "Famke"}
         )
 
         # Create 3 employees for split the name_related to
         # firstname and lastnames
-        self.employee10_id = self.employee_model.create(
+        cls.employee10_id = cls.employee_model.create(
             {"name": "Manuel Fernandez Gonzalez"}
         )
-        self.employee20_id = self.employee_model.create({"name": "Jean-Pierre Carnaud"})
-        self.employee30_id = self.employee_model.create({"name": "JenssensFamke"})
+        cls.employee20_id = cls.employee_model.create({"name": "Jean-Pierre Carnaud"})
+        cls.employee30_id = cls.employee_model.create({"name": "JenssensFamke"})
 
     def test_get_name_lastnames(self):
         """Validate the _get_name_lastnames method is concatenating
@@ -137,7 +138,7 @@ class TestEmployeeSecondLastname(TransactionCase):
         self.assertEqual(self.employee1_id.name, "Jean-Pierre Fernandez Carnaud")
 
     def test_change_lastname_with_set_last_first(self):
-        self.env["ir.config_parameter"].sudo().set_param(
+        self.env["ir.config_parameter"].sudo().set_str(
             "employee_names_order", "last_first"
         )
         self.employee1_id.write({"lastname": "Lopez"})
@@ -146,7 +147,7 @@ class TestEmployeeSecondLastname(TransactionCase):
         self.assertEqual(self.employee1_id.name, "Lopez Gonzalez Manuel")
 
     def test_change_name_with_set_last_first(self):
-        self.env["ir.config_parameter"].sudo().set_param(
+        self.env["ir.config_parameter"].sudo().set_str(
             "employee_names_order", "last_first"
         )
         self.employee1_id.write({"name": "Martinez Torres Pedro"})
@@ -164,7 +165,7 @@ class TestEmployeeSecondLastname(TransactionCase):
         self.assertEqual(self.employee1_id.lastname2, "Torres")
 
     def test_change_lastname_with_set_last_first_comma(self):
-        self.env["ir.config_parameter"].sudo().set_param(
+        self.env["ir.config_parameter"].sudo().set_str(
             "employee_names_order", "last_first_comma"
         )
         self.employee1_id.write({"lastname": "Lopez"})
