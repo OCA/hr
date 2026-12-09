@@ -1,7 +1,8 @@
 # Copyright 2025 Ángel Rivas <angel.rivas@sygel.es>
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
 
-from odoo import fields, models
+from odoo import _, api, fields, models
+from odoo.exceptions import ValidationError
 
 
 class ResPartner(models.Model):
@@ -13,7 +14,6 @@ class ResPartner(models.Model):
         column1="partner_id",
         column2="agreement_id",
         string="Collective Agreements",
-        check_company=True,
     )
     collective_agreement_count = fields.Integer(
         string="Collective Agreements Count",
@@ -43,3 +43,18 @@ class ResPartner(models.Model):
             },
             "target": "current",
         }
+
+    @api.constrains("collective_agreement_ids", "company_id")
+    def _check_collective_agreement_company(self):
+        for partner in self:
+            if partner.company_id and partner.collective_agreement_ids.filtered(
+                lambda agreement, company=partner.company_id: (
+                    agreement.company_id != company
+                )
+            ):
+                raise ValidationError(
+                    _(
+                        "The partner and its collective agreements must "
+                        "belong to the same company."
+                    )
+                )

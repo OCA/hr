@@ -1,6 +1,7 @@
 # Copyright 2025 Ángel Rivas <angel.rivas@sygel.es>
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
 
+from odoo.exceptions import ValidationError
 from odoo.tests.common import TransactionCase
 
 
@@ -118,3 +119,35 @@ class TestCollectiveAgreement(TransactionCase):
         self.assertNotIn(self.agreement, self.partner.collective_agreement_ids)
         self.assertEqual(action["type"], "ir.actions.client")
         self.assertEqual(action["tag"], "reload")
+
+    def test_assign_agreement_to_partner_without_company(self):
+        partner = self.env["res.partner"].create(
+            {"name": "Shared Partner", "company_id": False}
+        )
+        self.assertFalse(partner.company_id)
+        self.assertEqual(self.agreement.company_id, self.company)
+        partner.write({"collective_agreement_ids": [(4, self.agreement.id)]})
+        partner._check_company(["collective_agreement_ids"])
+        self.assertIn(self.agreement, partner.collective_agreement_ids)
+        self.assertIn(partner, self.agreement.partner_ids)
+        self.assertEqual(partner.collective_agreement_count, 1)
+
+    def test_assign_agreement_to_partner_with_different_company(self):
+        other_company = self.env["res.company"].create({"name": "Other Company"})
+        partner = self.env["res.partner"].create(
+            {"name": "Other Partner", "company_id": other_company.id}
+        )
+        with self.assertRaises(ValidationError):
+            partner.write({"collective_agreement_ids": [(4, self.agreement.id)]})
+
+    def test_assign_agreement_to_partner_with_same_company(self):
+        partner = self.env["res.partner"].create(
+            {"name": "Same Company Partner", "company_id": self.company.id}
+        )
+        partner.write({"collective_agreement_ids": [(4, self.agreement.id)]})
+        self.assertIn(self.agreement, partner.collective_agreement_ids)
+
+    def test_change_partner_to_incompatible_company(self):
+        other_company = self.env["res.company"].create({"name": "Other Company"})
+        with self.assertRaises(ValidationError):
+            self.partner.write({"company_id": other_company.id})
