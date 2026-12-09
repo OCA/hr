@@ -118,6 +118,13 @@ msgid "Partner"
 msgstr "Contacto"
 
 #. module: hr_collective_agreement_partner
+#. odoo-python
+#: code:addons/hr_collective_agreement_partner/models/res_partner.py:0
+msgid ""
+"The partner and its collective agreements must belong to the same company."
+msgstr ""
+
+#. module: hr_collective_agreement_partner
 #: model_terms:ir.ui.view,arch_db:hr_collective_agreement_partner.view_collective_agreement_tree_partner
 msgid "Unassign"
 msgstr "Desasignar"
