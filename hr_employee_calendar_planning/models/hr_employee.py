@@ -154,7 +154,7 @@ class HrEmployee(models.Model):
         domain=None,
     ):
         # Override function that change the calendar depending on date
-        if len(self) == 1 and self.calendar_ids:
+        if len(self) == 1 and self.sudo().calendar_ids:
             from_dt_tz = fields.Datetime.context_timestamp(self, from_datetime)
             check_date = from_dt_tz.date()
             planned_line = self._get_planning_calendars(check_date, check_date)
