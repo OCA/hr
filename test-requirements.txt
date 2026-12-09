@@ -1,0 +1,1 @@
+odoo-addon-hr_employee_firstname @ git+https://github.com/OCA/hr.git@refs/pull/1634/head#subdirectory=hr_employee_firstname
