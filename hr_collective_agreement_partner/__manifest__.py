@@ -4,7 +4,7 @@
 {
     "name": "Hr Collective Agreement Partner",
     "summary": "Partner integration for collective agreements",
-    "version": "18.0.1.0.0",
+    "version": "18.0.1.0.1",
     "author": "Sygel, Odoo Community Association (OCA)",
     "category": "Human Resources",
     "website": "https://github.com/OCA/hr",
