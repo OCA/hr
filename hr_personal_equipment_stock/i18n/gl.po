@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-05-23 17:46+0000\n"
+"PO-Revision-Date: 2026-12-14 16:44+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "Language: gl\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: hr_personal_equipment_stock
 #: model:ir.model,name:hr_personal_equipment_stock.model_hr_personal_equipment
@@ -89,8 +89,9 @@ msgstr "Grupo de Adquisicións"
 
 #. module: hr_personal_equipment_stock
 #: model:ir.model.fields,field_description:hr_personal_equipment_stock.field_hr_personal_equipment__lot_ids
+#, fuzzy
 msgid "Serial Numbers"
-msgstr ""
+msgstr "Números de serie"
 
 #. module: hr_personal_equipment_stock
 #: model:ir.model.fields,field_description:hr_personal_equipment_stock.field_hr_personal_equipment__skip_procurement
