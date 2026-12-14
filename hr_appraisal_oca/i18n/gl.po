@@ -6,16 +6,19 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 21:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: hr_appraisal_oca
 #: model:mail.template,body_html:hr_appraisal_oca.mail_template_appraisal_confirmation
+#, fuzzy
 msgid ""
 "<div style=\"margin: 0px; padding: 0px;\">\n"
 "                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
@@ -33,9 +36,29 @@ msgid ""
 "            </div>\n"
 "        "
 msgstr ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"        Confirmouse a avaliación de <t t-out=\"object.employee_id.name or "
+"'employee'\"></t>.<br>\n"
+"        <br><br>\n"
+"        Por favor, programen xuntos unha data para a avaliación.\n"
+"        <br><br>\n"
+"        <t t-if=\"ctx.get('recipient_users')\">\n"
+"            <p style=\"margin: 16px 0px 16px 0px; text-align: center;\">\n"
+"                <t t-set=\"link\" t-value=\"'/mail/"
+"view?model=hr.appraisal&amp;res_id=%s' % object.id\"></t>\n"
+"                <a style=\"background-color:#875A7B; padding: 8px 16px 8px "
+"16px; text-decoration: none; color: #fff; border-radius: 5px;\" t-att-"
+"href=\"link\">Ver avaliación</a>\n"
+"            </p>\n"
+"        </t>\n"
+"    </p>\n"
+"</div>\n"
+"        "
 
 #. module: hr_appraisal_oca
 #: model:mail.template,body_html:hr_appraisal_oca.mail_template_appraisal_request_from_employee
+#, fuzzy
 msgid ""
 "<div style=\"margin: 0px; padding: 0px;\">\n"
 "                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
@@ -63,9 +86,41 @@ msgid ""
 "            </div>\n"
 "        "
 msgstr ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"        Estimado/a\n"
+"        <t t-foreach=\"object.manager_ids\" t-as=\"manager\">\n"
+"            <t t-if=\"manager.work_email\">\n"
+"                <t t-out=\"manager.name or ''\"></t>,\n"
+"            </t>\n"
+"        </t>\n"
+"        <br>\n"
+"        <t t-out=\"user.name or ''\"></t> desexa realizar unha "
+"avaliación.<br>\n"
+"        <br>\n"
+"        <t t-if=\"ctx.get('user_body')\">\n"
+"            <div style=\"margin: 16px 0px 16px 0px; padding: 8px 16px 8px "
+"16px; background-color: #F1F1F1;\">\n"
+"                <t t-out=\"ctx.get('user_body')\"> </t>\n"
+"            </div>\n"
+"        </t>\n"
+"        <t t-if=\"ctx.get('recipient_users')\">\n"
+"            <p style=\"margin: 16px 0px 16px 0px; padding: 8px 16px 8px "
+"16px; text-align: center;\">\n"
+"                <t t-set=\"link\" t-value=\"'/mail/"
+"view?model=hr.appraisal&amp;res_id=%s' % object.id\"></t>\n"
+"                <a style=\"margin: auto; background-color:#875A7B; padding: "
+"8px 16px 8px 16px; text-decoration: none; color: #fff; border-radius: 5px;\" "
+"t-att-href=\"link\">Ver avaliación</a>\n"
+"            </p>\n"
+"        </t>\n"
+"    </p>\n"
+"</div>\n"
+"        "
 
 #. module: hr_appraisal_oca
 #: model:mail.template,body_html:hr_appraisal_oca.mail_template_appraisal_request
+#, fuzzy
 msgid ""
 "<div style=\"margin: 0px; padding: 0px;\">\n"
 "                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
@@ -97,9 +152,45 @@ msgid ""
 "            </div>\n"
 "        "
 msgstr ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"    <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"        Estimado/a\n"
+"        <t t-if=\"object.employee_id.work_email\">\n"
+"            <t t-out=\"object.employee_id.name or ''\"></t>,\n"
+"        </t>\n"
+"        <t t-foreach=\"object.manager_ids\" t-as=\"manager\">\n"
+"            <t t-if=\"user.id not in object.manager_user_ids.ids\">\n"
+"                <t t-out=\"manager.name or ''\"></t>,\n"
+"            </t>\n"
+"        </t>\n"
+"        <br>\n"
+"        Solicitouse unha avaliación por <t t-out=\"user.name or ''\"></t>"
+".<br>\n"
+"        <br>\n"
+"        <t t-if=\"ctx.get('user_body')\">\n"
+"            <div style=\"margin: 16px 0px 16px 0px; padding: 8px 16px 8px "
+"16px; background-color: #F1F1F1;\">\n"
+"                <t t-out=\"ctx.get('user_body')\"> </t>\n"
+"            </div>\n"
+"        </t>\n"
+"        <t t-if=\"ctx.get('recipient_users')\">\n"
+"            <p style=\"margin: 16px 0px 16px 0px; padding: 8px 16px 8px "
+"16px; text-align: center;\">\n"
+"                <t t-set=\"link\" t-value=\"'/mail/"
+"view?model=hr.appraisal&amp;res_id=%s' % object.id\"></t>\n"
+"                <a style=\"margin: auto; background-color:#875A7B; padding: "
+"8px 16px 8px 16px; text-decoration: none; color: #fff; border-radius: 5px;\" "
+"t-att-href=\"link\">Ver avaliación</a>\n"
+"            </p>\n"
+"        </t>\n"
+"        <br>\n"
+"    </p>\n"
+"</div>\n"
+"        "
 
 #. module: hr_appraisal_oca
 #: model:mail.template,body_html:hr_appraisal_oca.mail_template_appraisal_completed
+#, fuzzy
 msgid ""
 "<div>\n"
 "                The appraisal's status has been set to <strong style=\"box-sizing:border-box;font-weight:bold;\">Done</strong> by <t t-out=\"user.name or ''\"></t>.<br>\n"
@@ -113,14 +204,34 @@ msgid ""
 "            </div>\n"
 "        "
 msgstr ""
+"<div>\n"
+"    O estado da avaliación estableceuse como <strong style=\"box-"
+"sizing:border-box;font-weight:bold;\">Feito</strong> por <t t-"
+"out=\"user.name or ''\"></t>.<br>\n"
+"    <br>\n"
+"    <t t-if=\"ctx.get('recipient_users')\">\n"
+"        <p style=\"box-sizing:border-box;margin-top:24px;margin-"
+"bottom:16px\">\n"
+"            <t t-set=\"link\" t-value=\"'/mail/"
+"view?model=hr.appraisal&amp;res_id=%s' % object.id\"></t>\n"
+"            <a style=\"box-sizing:border-box;text-"
+"decoration:none;color:#7c7bad;background-color:#875A7B;padding:10px; "
+"color:#fff; border-radius:5px;\" t-att-href=\"link\">Ver avaliación do "
+"empregado</a>\n"
+"        </p>\n"
+"    </t>\n"
+"</div>\n"
+"        "
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_kanban_view
+#, fuzzy
 msgid "<span class=\"fa fa-bars fa-lg\" title=\"dropdown\"/>"
-msgstr ""
+msgstr "<span class=\"fa fa-bars fa-lg\" title=\"despregable\"/>"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.view_employee_form
+#, fuzzy
 msgid ""
 "<span class=\"o_stat_text\" attrs=\"{'invisible':[('last_appraisal_state', '==', '3_done')]}\">\n"
 "                            Ongoing\n"
@@ -132,67 +243,103 @@ msgid ""
 "                            Appraisal\n"
 "                        </span>"
 msgstr ""
+"<span class=\"o_stat_text\">\n"
+"                            Avaliación\n"
+"                        </span><span class=\"o_stat_text\" attrs=\""
+"{'invisible':[('last_appraisal_state', '==', '3_done')]}\">\n"
+"                            En curso \n"
+"                        </span>\n"
+"                        <span class=\"o_stat_text\" attrs=\"{'invisible':["
+"('last_appraisal_state', '!=', '3_done')]}\">\n"
+"                            Última\n"
+"                        </span>"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_form_view
+#, fuzzy
 msgid "<span class=\"o_stat_text\">Appraisals</span>"
-msgstr ""
+msgstr "<span class=\"o_stat_text\">Valoracións</span>"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_form_view
+#, fuzzy
 msgid ""
 "<span class=\"text-end\" attrs=\"{'invisible': ['|', ('manager_feedback_published', '=', True), ('can_see_manager_publish', '=', False)]}\">Not Visible to Employee </span>\n"
 "                                                <span class=\"text-end\" attrs=\"{'invisible': ['|', ('manager_feedback_published', '=', False), ('can_see_manager_publish', '=', False)]}\">Visible to Employee </span>"
 msgstr ""
+"<span class=\"text-end\" attrs=\"{'invisible': ['|', "
+"('manager_feedback_published', '=', True), ('can_see_manager_publish', '=', "
+"False)]}\">Non visible para o empregado </span>\n"
+"<span class=\"text-end\" attrs=\"{'invisible': ['|', "
+"('manager_feedback_published', '=', False), ('can_see_manager_publish', '=', "
+"False)]}\">Visible para o empregado </span>"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_form_view
+#, fuzzy
 msgid ""
 "<span class=\"text-end\" attrs=\"{'invisible': [('employee_feedback_published', '=', True)]}\">Not Visible to Manager </span>\n"
 "                                                <span class=\"text-end\" attrs=\"{'invisible': ['|', ('employee_feedback_published', '=', False), ('state', '=', '1_new')]}\">Visible to Manager </span>\n"
 "                                                <span class=\"text-end\" attrs=\"{'invisible': &quot;['|', ('employee_feedback_published', '=', False), ('state', '!=', '1_new')]&quot;}\">Visible &amp; Editable by Manager </span>"
 msgstr ""
+"<span class=\"text-end\" attrs=\"{'invisible': ["
+"('employee_feedback_published', '=', True)]}\">Non visible para o xerente </"
+"span>\n"
+"<span class=\"text-end\" attrs=\"{'invisible': ['|', "
+"('employee_feedback_published', '=', False), ('state', '=', '1_new')]}\">"
+"Visible para o xerente </span>\n"
+"<span class=\"text-end\" attrs=\"{'invisible': &quot;['|', "
+"('employee_feedback_published', '=', False), ('state', '!=', '1_new')]&quot;}"
+"\">Visible e editable polo xerente </span>"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__message_needaction
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__message_needaction
+#, fuzzy
 msgid "Action Needed"
-msgstr ""
+msgstr "Acción necesaria"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__activity_ids
+#, fuzzy
 msgid "Activities"
-msgstr ""
+msgstr "Actividades"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__activity_exception_decoration
+#, fuzzy
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "Indicador de excepción de actividade"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__activity_state
+#, fuzzy
 msgid "Activity State"
-msgstr ""
+msgstr "Estado da actividade"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__activity_type_icon
+#, fuzzy
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "Icona do tipo de actividade"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.actions.act_window,help:hr_appraisal_oca.hr_appraisal_tag_action_form
+#, fuzzy
 msgid "Add a new tag"
-msgstr ""
+msgstr "Engadir unha nova etiqueta"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_employee__allowed_user_ids
+#, fuzzy
 msgid "Allowed Users"
-msgstr ""
+msgstr "Usuarios permitidos"
 
 #. module: hr_appraisal_oca
 #. odoo-python
@@ -200,78 +347,88 @@ msgstr ""
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_request_wizard__appraisal_id
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_employee__appraisal_ids
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_form_view
-#, python-format
+#, fuzzy, python-format
 msgid "Appraisal"
-msgstr ""
+msgstr "Valoracións"
 
 #. module: hr_appraisal_oca
 #: model:ir.actions.act_window,name:hr_appraisal_oca.hr_appraisal_wizard_action
+#, fuzzy
 msgid "Appraisal Confirmation"
-msgstr ""
+msgstr "Confirmación de valoración"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__employee_appraisal_count
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_employee__appraisal_count
+#, fuzzy
 msgid "Appraisal Count"
-msgstr ""
+msgstr "Contador de valoracións"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__date_close
+#, fuzzy
 msgid "Appraisal Date"
-msgstr ""
+msgstr "Data de valoración"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.res_config_settings_view_form
+#, fuzzy
 msgid "Appraisal Feedback Templates"
-msgstr ""
+msgstr "Modelos de valoración"
 
 #. module: hr_appraisal_oca
 #. odoo-python
 #: code:addons/hr_appraisal_oca/models/hr_appraisal.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Appraisal Form to Fill"
-msgstr ""
+msgstr "Formulario de valoración para encher"
 
 #. module: hr_appraisal_oca
 #. odoo-python
 #: code:addons/hr_appraisal_oca/models/hr_appraisal.py:0
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_request_wizard_view
-#, python-format
+#, fuzzy, python-format
 msgid "Appraisal Request"
-msgstr ""
+msgstr "Solicitude de valoración"
 
 #. module: hr_appraisal_oca
 #: model:ir.actions.act_window,name:hr_appraisal_oca.hr_appraisal_request_wizard_action
+#, fuzzy
 msgid "Appraisal Request Confirmation"
-msgstr ""
+msgstr "Confirmación de solicitude de valoración"
 
 #. module: hr_appraisal_oca
 #: model:mail.template,subject:hr_appraisal_oca.mail_template_appraisal_request
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_request_wizard_view
+#, fuzzy
 msgid "Appraisal Requested"
-msgstr ""
+msgstr "Valoración solicitada"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.res_config_settings_view_form
+#, fuzzy
 msgid "Appraisal Settings"
-msgstr ""
+msgstr "Valoracións"
 
 #. module: hr_appraisal_oca
 #: model:ir.model,name:hr_appraisal_oca.model_hr_appraisal_tag
 #: model:ir.ui.menu,name:hr_appraisal_oca.menuitem_appraisal_tag
+#, fuzzy
 msgid "Appraisal Tags"
-msgstr ""
+msgstr "Etiquetas de valoración"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__appraisal_template_id
+#, fuzzy
 msgid "Appraisal Template"
-msgstr ""
+msgstr "Modelo de valoración"
 
 #. module: hr_appraisal_oca
 #: model:ir.actions.act_window,name:hr_appraisal_oca.hr_appraisal_template_action_form
 #: model:ir.ui.menu,name:hr_appraisal_oca.menuitem_appraisal_template
+#, fuzzy
 msgid "Appraisal Templates"
-msgstr ""
+msgstr "Modelos de valoración"
 
 #. module: hr_appraisal_oca
 #: model:ir.actions.act_window,name:hr_appraisal_oca.hr_appraisal_action_form
@@ -279,117 +436,137 @@ msgstr ""
 #: model:ir.ui.menu,name:hr_appraisal_oca.menu_hr_appraisal
 #: model:ir.ui.menu,name:hr_appraisal_oca.menu_hr_appraisal_root
 #: model:mail.activity.type,summary:hr_appraisal_oca.mail_act_hr_appraisal_cfr
+#, fuzzy
 msgid "Appraisals"
-msgstr ""
+msgstr "Avaliacións"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_form_view
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_search_view
+#, fuzzy
 msgid "Archived"
-msgstr ""
+msgstr "Arquivado"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__message_attachment_count
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__message_attachment_count
+#, fuzzy
 msgid "Attachment Count"
-msgstr ""
+msgstr "Número de ficheiros adxuntos"
 
 #. module: hr_appraisal_oca
 #: model:ir.model,name:hr_appraisal_oca.model_hr_employee_base
+#, fuzzy
 msgid "Basic Employee"
-msgstr ""
+msgstr "Empregado básico"
 
 #. module: hr_appraisal_oca
 #: model:mail.activity.type,name:hr_appraisal_oca.mail_act_hr_appraisal_cfr
+#, fuzzy
 msgid "CFR"
-msgstr ""
+msgstr "CFR"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_request_wizard__can_edit_body
+#, fuzzy
 msgid "Can Edit Body"
-msgstr ""
+msgstr "Pode editar o corpo"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_employee__can_open_last_appraisal
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_employee_base__can_open_last_appraisal
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_employee_public__can_open_last_appraisal
+#, fuzzy
 msgid "Can Open Last Appraisal"
-msgstr ""
+msgstr "Pode abrir a última valoración"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__can_see_employee_publish
+#, fuzzy
 msgid "Can See Employee Publish"
-msgstr ""
+msgstr "Pode ver a publicación do empregado"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__can_see_manager_publish
+#, fuzzy
 msgid "Can See Manager Publish"
-msgstr ""
+msgstr "Pode ver a publicación do xerente"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_request_wizard_view
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_wizard_form_view
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,help:hr_appraisal_oca.field_hr_appraisal__date_close
+#, fuzzy
 msgid "Closing date of the current appraisal"
-msgstr ""
+msgstr "Data de peche da valoración actual"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_tag__color
+#, fuzzy
 msgid "Color"
-msgstr ""
+msgstr "Cor"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__color
+#, fuzzy
 msgid "Color Index"
-msgstr ""
+msgstr "Índice de cores"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__company_id
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_template__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: hr_appraisal_oca
 #: model:ir.model,name:hr_appraisal_oca.model_res_config_settings
+#, fuzzy
 msgid "Config Settings"
-msgstr ""
+msgstr "Axustes de configuración"
 
 #. module: hr_appraisal_oca
 #: model:ir.ui.menu,name:hr_appraisal_oca.menu_hr_appraisal_configuration
+#, fuzzy
 msgid "Configuration"
-msgstr ""
+msgstr "Configuración"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_form_view
+#, fuzzy
 msgid "Confirm"
-msgstr ""
+msgstr "Confirmar"
 
 #. module: hr_appraisal_oca
 #. odoo-python
 #: code:addons/hr_appraisal_oca/models/hr_appraisal.py:0
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_wizard_form_view
-#, python-format
+#, fuzzy, python-format
 msgid "Confirmation"
-msgstr ""
+msgstr "Confirmación"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields.selection,name:hr_appraisal_oca.selection__hr_appraisal__state__2_pending
+#, fuzzy
 msgid "Confirmed"
-msgstr ""
+msgstr "Confirmado"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_request_wizard__body
+#, fuzzy
 msgid "Contents"
-msgstr ""
+msgstr "Contidos"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__created_by
+#, fuzzy
 msgid "Created By"
-msgstr ""
+msgstr "Creado por"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__create_uid
@@ -398,8 +575,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_template__create_uid
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__create_uid
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_send_email_with_template__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__create_date
@@ -408,34 +586,40 @@ msgstr ""
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_template__create_date
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__create_date
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_send_email_with_template__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_kanban_view
+#, fuzzy
 msgid "Date:"
-msgstr ""
+msgstr "Data:"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_res_config_settings__appraisal_default_template_id
+#, fuzzy
 msgid "Default Appraisal Template"
-msgstr ""
+msgstr "Modelo de valoración predeterminado"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,help:hr_appraisal_oca.field_res_config_settings__appraisal_default_template_id
+#, fuzzy
 msgid "Default template used for appraisals"
-msgstr ""
+msgstr "Modelo predeterminado utilizado para as valoracións"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__department_id
+#, fuzzy
 msgid "Department"
-msgstr ""
+msgstr "Departamento"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_template__description
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_template_form_view
+#, fuzzy
 msgid "Description"
-msgstr ""
+msgstr "Descrición"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__display_name
@@ -444,136 +628,160 @@ msgstr ""
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_template__display_name
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__display_name
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_send_email_with_template__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields.selection,name:hr_appraisal_oca.selection__hr_appraisal__state__3_done
+#, fuzzy
 msgid "Done"
-msgstr ""
+msgstr "Feito"
 
 #. module: hr_appraisal_oca
 #: model:ir.model,name:hr_appraisal_oca.model_hr_employee
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__employee_id
+#, fuzzy
 msgid "Employee"
-msgstr ""
+msgstr "Empregado"
 
 #. module: hr_appraisal_oca
 #: model:ir.model,name:hr_appraisal_oca.model_hr_appraisal
+#, fuzzy
 msgid "Employee Appraisal"
-msgstr ""
+msgstr "Valoración RR.HH."
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__employee_domain_ids
+#, fuzzy
 msgid "Employee Domain"
-msgstr ""
+msgstr "Dominio do empregado"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__employee_feedback
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_template__appraisal_employee_feedback_template
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_template_form_view
+#, fuzzy
 msgid "Employee Feedback"
-msgstr ""
+msgstr "Comentarios do empregado"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__employee_feedback_published
+#, fuzzy
 msgid "Employee Feedback Published"
-msgstr ""
+msgstr "Comentarios do empregado publicados"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__employee_feedback_template
+#, fuzzy
 msgid "Employee Feedback Template"
-msgstr ""
+msgstr "Modelo de retroalimentación do empregado"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__employee_user_id
+#, fuzzy
 msgid "Employee User"
-msgstr ""
+msgstr "Usuario do empregado"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_form_view
+#, fuzzy
 msgid "Employee feedback..."
-msgstr ""
+msgstr "Comentarios do empregado..."
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_form_view
+#, fuzzy
 msgid "Employee's Feedback"
-msgstr ""
+msgstr "Comentarios do empregado"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_form_view
+#, fuzzy
 msgid "Employee's Name"
-msgstr ""
+msgstr "Nome do empregado"
 
 #. module: hr_appraisal_oca
 #. odoo-python
 #: code:addons/hr_appraisal_oca/models/hr_appraisal.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Fill appraisal for %(employee)s "
-msgstr ""
+msgstr "Completar a valoración para %(employee)s "
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__message_follower_ids
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__message_follower_ids
+#, fuzzy
 msgid "Followers"
-msgstr ""
+msgstr "Seguidores"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__message_partner_ids
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__message_partner_ids
+#, fuzzy
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Seguidores (Contactos)"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,help:hr_appraisal_oca.field_hr_appraisal__activity_type_icon
+#, fuzzy
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "Icona de Font Awesome p. ex. fa-tasks"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__res_model
+#, fuzzy
 msgid "HR Appraisal"
-msgstr ""
+msgstr "Valoración RR.HH."
 
 #. module: hr_appraisal_oca
 #: model:ir.model,name:hr_appraisal_oca.model_hr_appraisal_template
+#, fuzzy
 msgid "HR Appraisal Templates"
-msgstr ""
+msgstr "Modelos de valoración de RR.HH."
 
 #. module: hr_appraisal_oca
 #: model:res.groups,name:hr_appraisal_oca.group_appraisal_hr_officer
+#, fuzzy
 msgid "HR Officer"
-msgstr ""
+msgstr "Oficial de Recursos Humanos"
 
 #. module: hr_appraisal_oca
 #: model:mail.template,name:hr_appraisal_oca.mail_template_appraisal_completed
+#, fuzzy
 msgid "HR: Appraisal Completed"
-msgstr ""
+msgstr "RR.HH.: valoración completada"
 
 #. module: hr_appraisal_oca
 #: model:mail.template,name:hr_appraisal_oca.mail_template_appraisal_confirmation
+#, fuzzy
 msgid "HR: Appraisal Confirmation"
-msgstr ""
+msgstr "RR.HH.: valoración confirmada"
 
 #. module: hr_appraisal_oca
 #: model:mail.template,name:hr_appraisal_oca.mail_template_appraisal_request_from_employee
+#, fuzzy
 msgid "HR: Employee Appraisal Request"
-msgstr ""
+msgstr "RR.HH.: solicitude de valoración do empregado"
 
 #. module: hr_appraisal_oca
 #: model:mail.template,name:hr_appraisal_oca.mail_template_appraisal_request
+#, fuzzy
 msgid "HR: Manager appraisal request"
-msgstr ""
+msgstr "RR.HH.: solicitude de valoración do xerente"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__has_message
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__has_message
+#, fuzzy
 msgid "Has Message"
-msgstr ""
+msgstr "Ten unha mensaxe"
 
 #. module: hr_appraisal_oca
 #: model:ir.module.category,description:hr_appraisal_oca.module_category_hr_appraisal
+#, fuzzy
 msgid "Helps to evaluate employees..."
-msgstr ""
+msgstr "Axuda a avaliar os empregados..."
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__id
@@ -582,68 +790,80 @@ msgstr ""
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_template__id
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__id
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_send_email_with_template__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__activity_exception_icon
+#, fuzzy
 msgid "Icon"
-msgstr ""
+msgstr "Icona"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,help:hr_appraisal_oca.field_hr_appraisal__activity_exception_icon
+#, fuzzy
 msgid "Icon to indicate an exception activity."
-msgstr ""
+msgstr "Icona para indicar unha actividade de excepción."
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,help:hr_appraisal_oca.field_hr_appraisal__message_needaction
 #: model:ir.model.fields,help:hr_appraisal_oca.field_hr_appraisal_wizard__message_needaction
+#, fuzzy
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Se está marcada, hai novas mensaxes que requiren a súa atención."
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,help:hr_appraisal_oca.field_hr_appraisal__message_has_error
 #: model:ir.model.fields,help:hr_appraisal_oca.field_hr_appraisal_wizard__message_has_error
+#, fuzzy
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Se está marcada, algunhas mensaxes teñen erro de envío."
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_template__is_default
+#, fuzzy
 msgid "Is Default"
-msgstr ""
+msgstr "É predeterminado"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_request_wizard__is_mail_template_editor
+#, fuzzy
 msgid "Is Editor"
-msgstr ""
+msgstr "É un editor"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__message_is_follower
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__message_is_follower
+#, fuzzy
 msgid "Is Follower"
-msgstr ""
+msgstr "É seguidor"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__is_manager
+#, fuzzy
 msgid "Is Manager"
-msgstr ""
+msgstr "É un xerente"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__job_id
+#, fuzzy
 msgid "Job Position"
-msgstr ""
+msgstr "Posto de traballo"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_request_wizard__lang
+#, fuzzy
 msgid "Language"
-msgstr ""
+msgstr "Idioma"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_employee__last_appraisal_id
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_employee_base__last_appraisal_id
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_employee_public__last_appraisal_id
+#, fuzzy
 msgid "Last Appraisal"
-msgstr ""
+msgstr "Última valoración"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal____last_update
@@ -652,8 +872,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_template____last_update
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard____last_update
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_send_email_with_template____last_update
+#, fuzzy
 msgid "Last Modified on"
-msgstr ""
+msgstr "Última modificación o"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__write_uid
@@ -662,8 +883,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_template__write_uid
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__write_uid
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_send_email_with_template__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__write_date
@@ -672,416 +894,509 @@ msgstr ""
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_template__write_date
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__write_date
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_send_email_with_template__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_request_wizard__template_id
+#, fuzzy
 msgid "Mail Template"
-msgstr ""
+msgstr "Modelo de correo electrónico"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__message_main_attachment_id
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__message_main_attachment_id
+#, fuzzy
 msgid "Main Attachment"
-msgstr ""
+msgstr "Anexos principais"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__manager_ids
+#, fuzzy
 msgid "Manager"
-msgstr ""
+msgstr "Xerente"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_form_view
+#, fuzzy
 msgid "Manager Assessment will show here"
-msgstr ""
+msgstr "A valoración do xerente aparecerá aquí"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__manager_feedback
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_template__appraisal_manager_feedback_template
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_template_form_view
+#, fuzzy
 msgid "Manager Feedback"
-msgstr ""
+msgstr "Comentarios do xerente"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__manager_feedback_published
+#, fuzzy
 msgid "Manager Feedback Published"
-msgstr ""
+msgstr "Comentarios do xerente publicados"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__manager_feedback_template
+#, fuzzy
 msgid "Manager Feedback Template"
-msgstr ""
+msgstr "Modelo de retroalimentación do xerente"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__manager_user_ids
+#, fuzzy
 msgid "Manager Users"
-msgstr ""
+msgstr "Usuarios xerentes"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_form_view
+#, fuzzy
 msgid "Manager feedback..."
-msgstr ""
+msgstr "Comentarios do xerente..."
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_form_view
+#, fuzzy
 msgid "Manager's Feedback"
-msgstr ""
+msgstr "Comentario do xerente"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_form_view
+#, fuzzy
 msgid "Mark as Done"
-msgstr ""
+msgstr "Marcar como feito"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__message_has_error
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__message_has_error
+#, fuzzy
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Erro de envío de mensaxe"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__message_ids
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__message_ids
+#, fuzzy
 msgid "Messages"
-msgstr ""
+msgstr "Mensaxes"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__my_activity_date_deadline
+#, fuzzy
 msgid "My Activity Deadline"
-msgstr ""
+msgstr "Data límite da miña actividade"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_tree_view
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: hr_appraisal_oca
 #. odoo-python
 #: code:addons/hr_appraisal_oca/models/hr_employee.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "New and Pending Appraisals"
-msgstr ""
+msgstr "Avaliacións novas e pendentes"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__activity_calendar_event_id
+#, fuzzy
 msgid "Next Activity Calendar Event"
-msgstr ""
+msgstr "Seguinte evento no calendario de actividades."
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__activity_date_deadline
+#, fuzzy
 msgid "Next Activity Deadline"
-msgstr ""
+msgstr "Data límite da seguinte actividade"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__activity_summary
+#, fuzzy
 msgid "Next Activity Summary"
-msgstr ""
+msgstr "Resumo da seguinte actividade"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__activity_type_id
+#, fuzzy
 msgid "Next Activity Type"
-msgstr ""
+msgstr "Tipo da seguinte actividade"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__message_needaction_counter
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__message_needaction_counter
+#, fuzzy
 msgid "Number of Actions"
-msgstr ""
+msgstr "Número de accións"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__message_has_error_counter
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__message_has_error_counter
+#, fuzzy
 msgid "Number of errors"
-msgstr ""
+msgstr "Número de erros"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,help:hr_appraisal_oca.field_hr_appraisal__message_needaction_counter
 #: model:ir.model.fields,help:hr_appraisal_oca.field_hr_appraisal_wizard__message_needaction_counter
+#, fuzzy
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Número de mensaxes que requiren unha acción"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,help:hr_appraisal_oca.field_hr_appraisal__message_has_error_counter
 #: model:ir.model.fields,help:hr_appraisal_oca.field_hr_appraisal_wizard__message_has_error_counter
+#, fuzzy
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Número de mensaxes con erro de envío"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_wizard_form_view
+#, fuzzy
 msgid "Ok"
-msgstr ""
+msgstr "Aceptar"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_employee__ongoing_appraisal_count
+#, fuzzy
 msgid "Ongoing Appraisal Count"
-msgstr ""
+msgstr "Número de avaliacións en curso"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,help:hr_appraisal_oca.field_hr_appraisal_request_wizard__lang
+#, fuzzy
 msgid ""
 "Optional translation language (ISO code) to select when sending out an "
 "email. If not set, the english version will be used. This should usually be "
 "a placeholder expression that provides the appropriate language, e.g. {{ "
 "object.partner_id.lang }}."
 msgstr ""
+"Idioma de tradución opcional (código ISO) a seleccionar para o envío de "
+"correos electrónicos. Se non se selecciona esta opción, utilizarase a "
+"versión en inglés. Polo xeral, úsase unha expresión de marcador de posición "
+"para indicar o idioma adecuado, por exemplo, {{ object.partner_id.lang }}."
 
 #. module: hr_appraisal_oca
 #. odoo-python
 #: code:addons/hr_appraisal_oca/models/hr_appraisal.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Previous Appraisals"
-msgstr ""
+msgstr "Avaliacións anteriores"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__note
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_form_view
+#, fuzzy
 msgid "Private Note"
-msgstr ""
+msgstr "Notas exclusivas do xerente"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_form_view
+#, fuzzy
 msgid "Private note (only accessible to people set as managers)"
 msgstr ""
+"Nota privada (só é accesible para as persoas establecidas como xerentes)"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_request_wizard__recipient_ids
+#, fuzzy
 msgid "Recipients"
-msgstr ""
+msgstr "Destinatarios"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_request_wizard__recipient_users
+#, fuzzy
 msgid "Recipients Users"
-msgstr ""
+msgstr "Usuarios destinatarios"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,help:hr_appraisal_oca.field_hr_appraisal__employee_user_id
+#, fuzzy
 msgid "Related user name for the resource to manage its access."
-msgstr ""
+msgstr "Usuario relacionado co recurso para xestionar o seu acceso."
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_request_wizard__render_model
+#, fuzzy
 msgid "Rendering Model"
-msgstr ""
+msgstr "Modelo de visualización"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_form_view
+#, fuzzy
 msgid "Reopen"
-msgstr ""
+msgstr "Reabrir"
 
 #. module: hr_appraisal_oca
 #: model:ir.model,name:hr_appraisal_oca.model_hr_appraisal_request_wizard
+#, fuzzy
 msgid "Request an Appraisal"
-msgstr ""
+msgstr "Solicitar unha valoración"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__res_id
+#, fuzzy
 msgid "Resource ID"
-msgstr ""
+msgstr "ID do recurso"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__activity_user_id
+#, fuzzy
 msgid "Responsible User"
-msgstr ""
+msgstr "Usuario responsable"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_form_view
+#, fuzzy
 msgid "Self Assessment will show here"
-msgstr ""
+msgstr "A autoavaliación aparecerá aquí"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_request_wizard_view
+#, fuzzy
 msgid "Send"
-msgstr ""
+msgstr "Enviar"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_form_view
+#, fuzzy
 msgid "Send by email"
-msgstr ""
+msgstr "Enviar por correo electrónico"
 
 #. module: hr_appraisal_oca
 #: model:ir.model,name:hr_appraisal_oca.model_send_email_with_template
+#, fuzzy
 msgid "Sending Email with Template"
-msgstr ""
+msgstr "Envío de correo electrónico con modelo"
 
 #. module: hr_appraisal_oca
 #: model:mail.template,description:hr_appraisal_oca.mail_template_appraisal_completed
+#, fuzzy
 msgid ""
 "Sent automatically to both employee and manager when appraisal is completed"
 msgstr ""
+"Envíase automaticamente tanto ao empregado como ao xerente ao completar a "
+"valoración"
 
 #. module: hr_appraisal_oca
 #: model:mail.template,description:hr_appraisal_oca.mail_template_appraisal_confirmation
+#, fuzzy
 msgid ""
 "Sent automatically to both employee and manager when appraisal is confirmed"
 msgstr ""
+"Envíase automaticamente tanto ao empregado como ao xerente ao confirmar a "
+"valoración"
 
 #. module: hr_appraisal_oca
 #: model:mail.template,description:hr_appraisal_oca.mail_template_appraisal_request
+#, fuzzy
 msgid ""
 "Sent manually to the employee by the manager who wants to do an appraisal"
 msgstr ""
+"O xerente que desexa realizar unha valoración énviallo de forma manual ao "
+"empregado"
 
 #. module: hr_appraisal_oca
 #: model:mail.template,description:hr_appraisal_oca.mail_template_appraisal_request_from_employee
+#, fuzzy
 msgid "Sent manually to the manager by the employee who wants an appraisal"
-msgstr ""
+msgstr "Enviado manualmente ao xestor polo empregado que desexa unha valoración"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.res_config_settings_view_form
+#, fuzzy
 msgid "Set default appraisal template"
-msgstr ""
+msgstr "Establecer modelo de valoración predeterminado"
 
 #. module: hr_appraisal_oca
 #: model:ir.actions.act_window,name:hr_appraisal_oca.action_hr_appraisal_config_settings
 #: model:ir.ui.menu,name:hr_appraisal_oca.settings_menu_hr_appraisal_oca
+#, fuzzy
 msgid "Settings"
-msgstr ""
+msgstr "Axustes"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__state
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_employee__last_appraisal_state
+#, fuzzy
 msgid "Status"
-msgstr ""
+msgstr "Estado"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,help:hr_appraisal_oca.field_hr_appraisal__activity_state
+#, fuzzy
 msgid ""
 "Status based on activities\n"
 "Overdue: Due date is already passed\n"
 "Today: Activity date is today\n"
 "Planned: Future activities."
 msgstr ""
+"Estado baseado en actividades\n"
+"Vencida: a data límite xa pasou\n"
+"Hoxe: a data límite é hoxe\n"
+"Planificada: actividades futuras."
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_request_wizard__subject
+#, fuzzy
 msgid "Subject"
-msgstr ""
+msgstr "Asunto"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_tag__name
+#, fuzzy
 msgid "Tag Name"
-msgstr ""
+msgstr "Nome de etiqueta"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.constraint,message:hr_appraisal_oca.constraint_hr_appraisal_tag_name_uniq
+#, fuzzy
 msgid "Tag name already exists !"
-msgstr ""
+msgstr "O nome da etiqueta xa existe!"
 
 #. module: hr_appraisal_oca
 #: model:ir.actions.act_window,name:hr_appraisal_oca.hr_appraisal_tag_action_form
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__tag_ids
+#, fuzzy
 msgid "Tags"
-msgstr ""
+msgstr "Etiquetas"
 
 #. module: hr_appraisal_oca
 #. odoo-python
 #: code:addons/hr_appraisal_oca/wizard/send_mail_with_template_wizard.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Template with XML ID {template_xml_id} not found."
-msgstr ""
+msgstr "Non se atopou o modelo co ID XML {template_xml_id}."
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,help:hr_appraisal_oca.field_hr_appraisal__note
+#, fuzzy
 msgid "The content of this note is not visible by the Employee."
-msgstr ""
+msgstr "O contido desta nota non é visible para o empregado."
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_wizard_form_view
+#, fuzzy
 msgid ""
 "The employee's feedback will be published without their consent. Do you really want to publish it?\n"
 "                    This action will be logger in the chatter."
 msgstr ""
+"Os comentarios do empregado publicaranse sen o seu consentimento. Confirma "
+"que desexa publicalos?\n"
+"                    Esta acción rexistrarase no chatter."
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields.selection,name:hr_appraisal_oca.selection__hr_appraisal__state__1_new
+#, fuzzy
 msgid "To Confirm"
-msgstr ""
+msgstr "A confirmar"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,help:hr_appraisal_oca.field_hr_appraisal__activity_exception_decoration
+#, fuzzy
 msgid "Type of the exception activity on record."
-msgstr ""
+msgstr "Tipo de actividade de excepción no rexistro."
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_template_form_view
+#, fuzzy
 msgid ""
 "Use this area to write the content that will be displayed for the Employee."
 "                                         You can use a lot of options with "
 "the html editor, accessible by pressing / on the keyboard."
 msgstr ""
+"Utilice esta área para escribir o contido que se mostrará ao "
+"empregado.                                         Pode usar numerosas "
+"opcións co editor HTML, ao que se accede premendo / no teclado."
 
 #. module: hr_appraisal_oca
 #: model:res.groups,name:hr_appraisal_oca.group_appraisal_user
+#, fuzzy
 msgid "User"
-msgstr ""
+msgstr "Usuario"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_request_wizard__user_body
+#, fuzzy
 msgid "User Contents"
-msgstr ""
+msgstr "Contidos do usuario"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_template_form_view
+#, fuzzy
 msgid "Visible to all"
-msgstr ""
+msgstr "Visible para todos"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal__website_message_ids
 #: model:ir.model.fields,field_description:hr_appraisal_oca.field_hr_appraisal_wizard__website_message_ids
+#, fuzzy
 msgid "Website Messages"
-msgstr ""
+msgstr "Mensaxes do sitio web"
 
 #. module: hr_appraisal_oca
 #: model:ir.model.fields,help:hr_appraisal_oca.field_hr_appraisal__website_message_ids
 #: model:ir.model.fields,help:hr_appraisal_oca.field_hr_appraisal_wizard__website_message_ids
+#, fuzzy
 msgid "Website communication history"
-msgstr ""
+msgstr "Historial de comunicación do sitio web"
 
 #. module: hr_appraisal_oca
 #: model:ir.model,name:hr_appraisal_oca.model_hr_appraisal_wizard
+#, fuzzy
 msgid "Wizard for feedback visibility confirmation to manager"
-msgstr ""
+msgstr "Asistente para a confirmación da visibilidade dos comentarios ao xestor"
 
 #. module: hr_appraisal_oca
 #: model:mail.template,subject:hr_appraisal_oca.mail_template_appraisal_completed
+#, fuzzy
 msgid "Your Appraisal has been completed"
-msgstr ""
+msgstr "A súa valoración foi completada"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_template_form_view
+#, fuzzy
 msgid "e.g. Annual Appraisal"
-msgstr ""
+msgstr "p. ex. Valoración anual"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_tag_form_view
+#, fuzzy
 msgid "e.g. Remediation, Team, Improvement plan, Career change, ..."
-msgstr ""
+msgstr "p. ex. Remediación, Equipo, Plan de mellora, Cambio de carreira, ..."
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_kanban_view
+#, fuzzy
 msgid "oe_kanban_text_red"
-msgstr ""
+msgstr "oe_kanban_text_red"
 
 #. module: hr_appraisal_oca
 #: model_terms:ir.ui.view,arch_db:hr_appraisal_oca.hr_appraisal_form_view
+#, fuzzy
 msgid "once published"
-msgstr ""
+msgstr "unha vez publicada"
 
 #. module: hr_appraisal_oca
 #. odoo-python
 #: code:addons/hr_appraisal_oca/wizard/hr_appraisal_wizard.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "{user_name} decided, as Appraisal Officer, to publish the employee's "
 "feedback"
 msgstr ""
+"{user_name} decidiu, como Avaliador, publicar os comentarios do empregado"
 
 #. module: hr_appraisal_oca
 #: model:mail.template,subject:hr_appraisal_oca.mail_template_appraisal_request_from_employee
+#, fuzzy
 msgid "{{ user.name or ''}} requests an Appraisal"
-msgstr ""
+msgstr "{{ user.name or ''}} solicita unha valoración"
 
 #. module: hr_appraisal_oca
 #: model:mail.template,subject:hr_appraisal_oca.mail_template_appraisal_confirmation
+#, fuzzy
 msgid "{{object.employee_id.name}}: Appraisal Confirmed"
-msgstr ""
+msgstr "{{object.employee_id.name}}: Valoración confirmada"
