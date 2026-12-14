@@ -6,82 +6,101 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 21:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: resource_multi_week_calendar
 #: model:ir.model.fields,field_description:resource_multi_week_calendar.field_resource_calendar__child_calendar_ids
+#, fuzzy
 msgid "Alternating Working Times"
-msgstr ""
+msgstr "Xornadas de traballo alternas"
 
 #. module: resource_multi_week_calendar
 #: model:ir.model.fields,field_description:resource_multi_week_calendar.field_resource_calendar__current_multi_week_calendar_id
+#, fuzzy
 msgid "Current Multi Week Calendar"
-msgstr ""
+msgstr "Calendario multisenmana actual"
 
 #. module: resource_multi_week_calendar
 #: model:ir.model.fields,field_description:resource_multi_week_calendar.field_resource_calendar__current_week_number
+#, fuzzy
 msgid "Current Week Number"
-msgstr ""
+msgstr "Número da semana actual"
 
 #. module: resource_multi_week_calendar
 #: model:ir.model.fields,field_description:resource_multi_week_calendar.field_resource_calendar__multi_week_epoch_date
+#, fuzzy
 msgid "Date of First Week"
-msgstr ""
+msgstr "Data da primeira semana"
 
 #. module: resource_multi_week_calendar
 #: model:ir.model.fields,field_description:resource_multi_week_calendar.field_resource_calendar__is_multi_week
+#, fuzzy
 msgid "Is Multi Week"
-msgstr ""
+msgstr "É multisenmana"
 
 #. module: resource_multi_week_calendar
 #: model:ir.model.fields,field_description:resource_multi_week_calendar.field_resource_calendar__parent_calendar_id
+#, fuzzy
 msgid "Main Working Time"
-msgstr ""
+msgstr "Xornada de traballo principal"
 
 #. module: resource_multi_week_calendar
 #: model:ir.model.fields,field_description:resource_multi_week_calendar.field_resource_calendar__multi_week_calendar_ids
+#, fuzzy
 msgid "Multi Week Calendar"
-msgstr ""
+msgstr "Calendario multisenmana"
 
 #. module: resource_multi_week_calendar
 #: model_terms:ir.ui.view,arch_db:resource_multi_week_calendar.view_resource_calendar_search
+#, fuzzy
 msgid "Only Main Working Times"
-msgstr ""
+msgstr "Só as xornadas de traballo principais"
 
 #. module: resource_multi_week_calendar
 #: model:ir.model,name:resource_multi_week_calendar.model_resource_calendar
+#, fuzzy
 msgid "Resource Working Time"
-msgstr ""
+msgstr "Tempo de traballo de recursos"
 
 #. module: resource_multi_week_calendar
 #: model:ir.model.fields,field_description:resource_multi_week_calendar.field_resource_calendar__week_number
+#, fuzzy
 msgid "Week Number"
-msgstr ""
+msgstr "Número de semana"
 
 #. module: resource_multi_week_calendar
 #: model:ir.model.fields,field_description:resource_multi_week_calendar.field_resource_calendar__week_sequence
+#, fuzzy
 msgid "Week Sequence"
-msgstr ""
+msgstr "Secuencia de semanas"
 
 #. module: resource_multi_week_calendar
 #: model:ir.model.fields,help:resource_multi_week_calendar.field_resource_calendar__multi_week_epoch_date
+#, fuzzy
 msgid ""
 "When using alternating weeks, the week which contains the\n"
 "        specified date becomes the first week, and all subsequent weeks\n"
 "        alternate in order."
 msgstr ""
+"Ao usar semanas alternas, a semana que contén a data indicada convértese na "
+"primeira semana, e todas as semanas seguintes altérnanse en orde."
 
 #. module: resource_multi_week_calendar
 #. odoo-python
 #: code:addons/resource_multi_week_calendar/models/resource_calendar.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Working Time '%(name)s' may not be the Main Working Time of another Working "
 "Time ('%(child)s') while it has a Main Working Time itself ('%(parent)s')"
 msgstr ""
+"A xornada de traballo '%(name)s' non pode ser a xornada de traballo "
+"principal doutra xornada de traballo ('%(child)s') mentres ten unha xornada "
+"de traballo principal propia ('%(parent)s')"
