@@ -6,90 +6,108 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 21:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: hr_personal_equipment_request_tier_validation
 #: model:ir.model.fields,field_description:hr_personal_equipment_request_tier_validation.field_hr_personal_equipment_request__can_review
+#, fuzzy
 msgid "Can Review"
-msgstr ""
+msgstr "Pode escribir recensións"
 
 #. module: hr_personal_equipment_request_tier_validation
 #: model:ir.model.fields,field_description:hr_personal_equipment_request_tier_validation.field_hr_personal_equipment_request__has_comment
+#, fuzzy
 msgid "Has Comment"
-msgstr ""
+msgstr "Ten comentario"
 
 #. module: hr_personal_equipment_request_tier_validation
 #: model:ir.model.fields,field_description:hr_personal_equipment_request_tier_validation.field_hr_personal_equipment_request__is_reevaluation_required
+#, fuzzy
 msgid "Is Reevaluation Required"
-msgstr ""
+msgstr "É necesaria a reavaliación"
 
 #. module: hr_personal_equipment_request_tier_validation
 #: model:ir.model.fields,field_description:hr_personal_equipment_request_tier_validation.field_hr_personal_equipment_request__need_validation
+#, fuzzy
 msgid "Need Validation"
-msgstr ""
+msgstr "Necesita validación"
 
 #. module: hr_personal_equipment_request_tier_validation
 #: model:ir.model.fields,field_description:hr_personal_equipment_request_tier_validation.field_hr_personal_equipment_request__next_review
+#, fuzzy
 msgid "Next Review"
-msgstr ""
+msgstr "Seguinte revisión"
 
 #. module: hr_personal_equipment_request_tier_validation
 #: model:tier.definition,name:hr_personal_equipment_request_tier_validation.tier_definition_personal_equipment_request
+#, fuzzy
 msgid "Personal Equipment Request Tier Validation"
-msgstr ""
+msgstr "Validación por niveis da solicitude de equipamento persoal"
 
 #. module: hr_personal_equipment_request_tier_validation
 #: model:ir.model.fields,field_description:hr_personal_equipment_request_tier_validation.field_hr_personal_equipment_request__rejected
+#, fuzzy
 msgid "Rejected"
-msgstr ""
+msgstr "Rexeitado"
 
 #. module: hr_personal_equipment_request_tier_validation
 #: model:ir.model.fields,field_description:hr_personal_equipment_request_tier_validation.field_hr_personal_equipment_request__rejected_message
+#, fuzzy
 msgid "Rejected Message"
-msgstr ""
+msgstr "Mensaxe rexeitada"
 
 #. module: hr_personal_equipment_request_tier_validation
 #: model:ir.model.fields,field_description:hr_personal_equipment_request_tier_validation.field_hr_personal_equipment_request__reviewer_ids
+#, fuzzy
 msgid "Reviewers"
-msgstr ""
+msgstr "Revisores"
 
 #. module: hr_personal_equipment_request_tier_validation
 #: model:ir.model,name:hr_personal_equipment_request_tier_validation.model_hr_personal_equipment_request
+#, fuzzy
 msgid "This model allows to create a personal equipment request"
-msgstr ""
+msgstr "Este modelo permite crear unha solicitude de equipo persoal"
 
 #. module: hr_personal_equipment_request_tier_validation
 #: model:ir.model,name:hr_personal_equipment_request_tier_validation.model_tier_definition
+#, fuzzy
 msgid "Tier Definition"
-msgstr ""
+msgstr "Definición do nivel"
 
 #. module: hr_personal_equipment_request_tier_validation
 #: model:ir.model.fields,field_description:hr_personal_equipment_request_tier_validation.field_hr_personal_equipment_request__to_validate_message
+#, fuzzy
 msgid "To Validate Message"
-msgstr ""
+msgstr "Para validar a mensaxe"
 
 #. module: hr_personal_equipment_request_tier_validation
 #: model:ir.model.fields,field_description:hr_personal_equipment_request_tier_validation.field_hr_personal_equipment_request__validated
+#, fuzzy
 msgid "Validated"
-msgstr ""
+msgstr "Validada"
 
 #. module: hr_personal_equipment_request_tier_validation
 #: model:ir.model.fields,field_description:hr_personal_equipment_request_tier_validation.field_hr_personal_equipment_request__validated_message
+#, fuzzy
 msgid "Validated Message"
-msgstr ""
+msgstr "Mensaxe validada"
 
 #. module: hr_personal_equipment_request_tier_validation
 #: model:ir.model.fields,field_description:hr_personal_equipment_request_tier_validation.field_hr_personal_equipment_request__validation_status
+#, fuzzy
 msgid "Validation Status"
-msgstr ""
+msgstr "Estado da validación"
 
 #. module: hr_personal_equipment_request_tier_validation
 #: model:ir.model.fields,field_description:hr_personal_equipment_request_tier_validation.field_hr_personal_equipment_request__review_ids
+#, fuzzy
 msgid "Validations"
-msgstr ""
+msgstr "Validacións"
