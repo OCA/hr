@@ -6,234 +6,286 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 19:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: hr_employee_calendar_planning
 #. odoo-python
 #: code:addons/hr_employee_calendar_planning/models/resource_calendar.py:0
+#, fuzzy
 msgid ""
 "%(item_name)s is used in %(total_items)s employee(s) related to another "
 "company."
 msgstr ""
+"%(item_name)s está en uso en %(total_items)s empregados relacionados con "
+"outra empresa."
 
 #. module: hr_employee_calendar_planning
 #. odoo-python
 #: code:addons/hr_employee_calendar_planning/models/resource_calendar.py:0
+#, fuzzy
 msgid ""
 "%(item_name)s is used in %(total_items)s employee(s).You should change them "
 "first."
 msgstr ""
+"%(item_name)s está en uso en %(total_items)s empregado(s). Debería cambialos "
+"primeiro."
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_resource_calendar__active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_resource_calendar__auto_generate
+#, fuzzy
 msgid "Auto Generate"
-msgstr ""
+msgstr "Xeración automática"
 
 #. module: hr_employee_calendar_planning
 #. odoo-python
 #: code:addons/hr_employee_calendar_planning/models/hr_employee.py:0
+#, fuzzy
 msgid "Auto generated calendar for employee"
-msgstr ""
+msgstr "Horario xerado automaticamente para o empregado"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_resource_calendar__hours_per_day
 #: model_terms:ir.ui.view,arch_db:hr_employee_calendar_planning.resource_calendar_form
+#, fuzzy
 msgid "Average Hour per Day"
-msgstr ""
+msgstr "Promedio de horas ao día"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,help:hr_employee_calendar_planning.field_resource_calendar__hours_per_day
 #: model:ir.model.fields,help:hr_employee_calendar_planning.field_resource_calendar__stored_hours_per_day
+#, fuzzy
 msgid ""
 "Average hours per day a resource is supposed to work with this calendar."
 msgstr ""
+"Promedio de horas ao día que un recurso debe traballar con este calendario."
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model,name:hr_employee_calendar_planning.model_hr_employee_base
+#, fuzzy
 msgid "Basic Employee"
-msgstr ""
+msgstr "Empregado básico"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee__calendar_ids
+#, fuzzy
 msgid "Calendar planning"
-msgstr ""
+msgstr "Planificación de horarios"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee_calendar__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_resource_calendar__full_time_required_hours
+#, fuzzy
 msgid "Company Full Time"
-msgstr ""
+msgstr "Tempo completo da empresa"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee_calendar__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee_calendar__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.constraint,message:hr_employee_calendar_planning.constraint_hr_employee_calendar_date_consistency
+#, fuzzy
 msgid "Date end should be higher than date start"
-msgstr ""
+msgstr "A data de fin debe ser posterior á data de inicio"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee_calendar__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model,name:hr_employee_calendar_planning.model_hr_employee
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee_calendar__employee_id
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_resource_calendar__employee_ids
+#, fuzzy
 msgid "Employee"
-msgstr ""
+msgstr "Empregado"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model,name:hr_employee_calendar_planning.model_hr_employee_calendar
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_resource_calendar__employee_calendar_ids
+#, fuzzy
 msgid "Employee Calendar"
-msgstr ""
+msgstr "Horario do empregado"
 
 #. module: hr_employee_calendar_planning
 #: model_terms:ir.ui.view,arch_db:hr_employee_calendar_planning.resource_calendar_form
+#, fuzzy
 msgid "Employee Calendars"
-msgstr ""
+msgstr "Calendarios dos empregados"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee_calendar__date_end
+#, fuzzy
 msgid "End Date"
-msgstr ""
+msgstr "Data de finalización"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_resource_calendar__flexible_hours
 #: model_terms:ir.ui.view,arch_db:hr_employee_calendar_planning.resource_calendar_form
+#, fuzzy
 msgid "Flexible Hours"
-msgstr ""
+msgstr "Horas flexibles"
 
 #. module: hr_employee_calendar_planning
 #: model_terms:ir.ui.view,arch_db:hr_employee_calendar_planning.resource_calendar_form
+#, fuzzy
 msgid "Hours per Week"
-msgstr ""
+msgstr "Horas por semana"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee_calendar__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,help:hr_employee_calendar_planning.field_resource_calendar__active
+#, fuzzy
 msgid ""
 "If the active field is set to false, it will allow you to hide the Working "
 "Time without removing it."
 msgstr ""
+"Se o campo activo está definido como \"False\", permitiralle ocultar as "
+"\"horas de traballo\" sen retiralas."
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee__is_flexible
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee_base__is_flexible
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee_public__is_flexible
+#, fuzzy
 msgid "Is Flexible"
-msgstr ""
+msgstr "É flexible"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee__is_fully_flexible
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee_base__is_fully_flexible
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee_public__is_fully_flexible
+#, fuzzy
 msgid "Is Fully Flexible"
-msgstr ""
+msgstr "É completamente flexible"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee_calendar__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee_calendar__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,help:hr_employee_calendar_planning.field_resource_calendar__full_time_required_hours
 #: model:ir.model.fields,help:hr_employee_calendar_planning.field_resource_calendar__stored_full_time_required_hours
+#, fuzzy
 msgid ""
 "Number of hours to work on the company schedule to be considered as "
 "fulltime."
 msgstr ""
+"Número de horas a traballar no horario da empresa para considerarse como "
+"tempo completo."
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model,name:hr_employee_calendar_planning.model_resource_mixin
+#, fuzzy
 msgid "Resource Mixin"
-msgstr ""
+msgstr "Mixin de recursos"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model,name:hr_employee_calendar_planning.model_resource_calendar
+#, fuzzy
 msgid "Resource Working Time"
-msgstr ""
+msgstr "Tempo de traballo de recursos"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model,name:hr_employee_calendar_planning.model_resource_resource
+#, fuzzy
 msgid "Resources"
-msgstr ""
+msgstr "Recursos"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee_calendar__date_start
+#, fuzzy
 msgid "Start Date"
-msgstr ""
+msgstr "Data de inicio"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_resource_calendar__stored_flexible_hours
+#, fuzzy
 msgid "Stored Flexible Hours"
-msgstr ""
+msgstr "Horas flexibles almacenadas"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_resource_calendar__stored_full_time_required_hours
+#, fuzzy
 msgid "Stored Full Time Required Hours"
-msgstr ""
+msgstr "Horas requiridas a tempo completo almacenadas"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_resource_calendar__stored_hours_per_day
+#, fuzzy
 msgid "Stored Hours Per Day"
-msgstr ""
+msgstr "Horas ao día almacenadas"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee__stored_is_flexible
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee_base__stored_is_flexible
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee_public__stored_is_flexible
+#, fuzzy
 msgid "Stored Is Flexible"
-msgstr ""
+msgstr "Almacenado é flexible"
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,help:hr_employee_calendar_planning.field_resource_calendar__flexible_hours
 #: model:ir.model.fields,help:hr_employee_calendar_planning.field_resource_calendar__stored_flexible_hours
+#, fuzzy
 msgid ""
 "When enabled, it will allow employees to work flexibly, without relying on "
 "the company's working schedule (working hours)."
 msgstr ""
+"Cando esta opción está activada, os empregados poden traballar de forma "
+"flexible sen depender do calendario laboral da empresa (horario laboral)."
 
 #. module: hr_employee_calendar_planning
 #: model:ir.model.fields,field_description:hr_employee_calendar_planning.field_hr_employee_calendar__calendar_id
+#, fuzzy
 msgid "Working Time"
-msgstr ""
+msgstr "Tempo de traballo"
 
 #. module: hr_employee_calendar_planning
 #. odoo-python
 #: code:addons/hr_employee_calendar_planning/models/hr_employee.py:0
+#, fuzzy
 msgid "You can not create employees without any calendar."
-msgstr ""
+msgstr "Non pode crear empregados sen ningún calendario."
