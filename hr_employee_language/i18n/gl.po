@@ -6,582 +6,697 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 19:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__sq_al
+#, fuzzy
 msgid "Albanian / Shqip"
-msgstr ""
+msgstr "Albanés / Shqip"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__am_et
+#, fuzzy
 msgid "Amharic / አምሃርኛ"
-msgstr ""
+msgstr "Amhárico / አምሃርኛ"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__ar_sy
+#, fuzzy
 msgid "Arabic (Syria) / الْعَرَبيّة"
-msgstr ""
+msgstr "Árabe (Siria) / الْعَرَبيّة"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__ar_001
+#, fuzzy
 msgid "Arabic / الْعَرَبيّة"
-msgstr ""
+msgstr "Árabe / الْعَرَبيّة"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__az_az
+#, fuzzy
 msgid "Azerbaijani / Azərbaycanca"
-msgstr ""
+msgstr "Azerí / Azərbaycanca"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__eu_es
+#, fuzzy
 msgid "Basque / Euskara"
-msgstr ""
+msgstr "Éuscaro / Euskara"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__be_by
+#, fuzzy
 msgid "Belarusian / Беларуская мова"
-msgstr ""
+msgstr "Bielorruso / Беларуская мова"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__bn_in
+#, fuzzy
 msgid "Bengali / বাংলা"
-msgstr ""
+msgstr "Bengalí / বাংলা"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__bs_ba
+#, fuzzy
 msgid "Bosnian / bosanski jezik"
-msgstr ""
+msgstr "Bosníaco / bosanski jezik"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__bg_bg
+#, fuzzy
 msgid "Bulgarian / български език"
-msgstr ""
+msgstr "Búlgaro / български език"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__my_mm
+#, fuzzy
 msgid "Burmese / ဗမာစာ"
-msgstr ""
+msgstr "Birmano / ဗမာစာ"
 
 #. module: hr_employee_language
 #: model_terms:ir.ui.view,arch_db:hr_employee_language.view_hr_employee_language_search
+#, fuzzy
 msgid "Can Listen"
-msgstr ""
+msgstr "Pode escoitar"
 
 #. module: hr_employee_language
 #: model_terms:ir.ui.view,arch_db:hr_employee_language.view_hr_employee_language_search
+#, fuzzy
 msgid "Can Read"
-msgstr ""
+msgstr "Pode ler"
 
 #. module: hr_employee_language
 #: model_terms:ir.ui.view,arch_db:hr_employee_language.view_hr_employee_language_search
+#, fuzzy
 msgid "Can Speak"
-msgstr ""
+msgstr "Pode falar"
 
 #. module: hr_employee_language
 #: model_terms:ir.ui.view,arch_db:hr_employee_language.view_hr_employee_language_search
+#, fuzzy
 msgid "Can Write"
-msgstr ""
+msgstr "Pode escribir"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__ca_es
+#, fuzzy
 msgid "Catalan / Català"
-msgstr ""
+msgstr "Catalán / Català"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__zh_hk
+#, fuzzy
 msgid "Chinese (HK)"
-msgstr ""
+msgstr "Chinés (HK)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__zh_cn
+#, fuzzy
 msgid "Chinese (Simplified) / 简体中文"
-msgstr ""
+msgstr "Chinés (simplificado) / 简体中文"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__zh_tw
+#, fuzzy
 msgid "Chinese (Traditional) / 繁體中文"
-msgstr ""
+msgstr "Chinés (tradicional) / 繁體中文"
 
 #. module: hr_employee_language
 #: model:ir.model.fields,field_description:hr_employee_language.field_hr_employee_language__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: hr_employee_language
 #: model:ir.model.fields,field_description:hr_employee_language.field_hr_employee_language__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__hr_hr
+#, fuzzy
 msgid "Croatian / hrvatski jezik"
-msgstr ""
+msgstr "Croata / hrvatski jezik"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__cs_cz
+#, fuzzy
 msgid "Czech / Čeština"
-msgstr ""
+msgstr "Checo / Čeština"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__da_dk
+#, fuzzy
 msgid "Danish / Dansk"
-msgstr ""
+msgstr "Dinamarqués / Dansk"
 
 #. module: hr_employee_language
 #: model:ir.model.fields,field_description:hr_employee_language.field_hr_employee_language__description
+#, fuzzy
 msgid "Description"
-msgstr ""
+msgstr "Descrición"
 
 #. module: hr_employee_language
 #: model:ir.model.fields,field_description:hr_employee_language.field_hr_employee_language__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__nl_be
+#, fuzzy
 msgid "Dutch (BE) / Nederlands (BE)"
-msgstr ""
+msgstr "Neerlandés (BE) / Nederlands (BE)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__nl_nl
+#, fuzzy
 msgid "Dutch / Nederlands"
-msgstr ""
+msgstr "Neerlandés / Nederlands"
 
 #. module: hr_employee_language
 #: model:ir.model,name:hr_employee_language.model_hr_employee
 #: model:ir.model.fields,field_description:hr_employee_language.field_hr_employee_language__employee_id
 #: model_terms:ir.ui.view,arch_db:hr_employee_language.view_hr_employee_language_search
+#, fuzzy
 msgid "Employee"
-msgstr ""
+msgstr "Empregado"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__en_au
+#, fuzzy
 msgid "English (AU)"
-msgstr ""
+msgstr "Inglés (AU)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__en_ca
+#, fuzzy
 msgid "English (CA)"
-msgstr ""
+msgstr "Inglés (CA)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__en_in
+#, fuzzy
 msgid "English (IN)"
-msgstr ""
+msgstr "Inglés (IN)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__en_nz
+#, fuzzy
 msgid "English (NZ)"
-msgstr ""
+msgstr "Inglés (NZ)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__en_gb
+#, fuzzy
 msgid "English (UK)"
-msgstr ""
+msgstr "Inglés (Reino Unido)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__en_us
+#, fuzzy
 msgid "English (US)"
-msgstr ""
+msgstr "Inglés (EE. UU.)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__et_ee
+#, fuzzy
 msgid "Estonian / Eesti keel"
-msgstr ""
+msgstr "Estonio / Eesti keel"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__fi_fi
+#, fuzzy
 msgid "Finnish / Suomi"
-msgstr ""
+msgstr "Finés / Suomi"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__fr_be
+#, fuzzy
 msgid "French (BE) / Français (BE)"
-msgstr ""
+msgstr "Francés (BE) / Français (BE)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__fr_ca
+#, fuzzy
 msgid "French (CA) / Français (CA)"
-msgstr ""
+msgstr "Francés (CA) / Français (CA)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__fr_ch
+#, fuzzy
 msgid "French (CH) / Français (CH)"
-msgstr ""
+msgstr "Francés (CH) / Français (CH)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__fr_fr
+#, fuzzy
 msgid "French / Français"
-msgstr ""
+msgstr "Francés / Français"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__gl_es
+#, fuzzy
 msgid "Galician / Galego"
-msgstr ""
+msgstr "Galego / Galego"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__ka_ge
+#, fuzzy
 msgid "Georgian / ქართული ენა"
-msgstr ""
+msgstr "Xeorxiano / ქართული ენა"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__de_ch
+#, fuzzy
 msgid "German (CH) / Deutsch (CH)"
-msgstr ""
+msgstr "Alemán (CH) / Deutsch (CH)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__de_de
+#, fuzzy
 msgid "German / Deutsch"
-msgstr ""
+msgstr "Alemán / Deutsch"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__el_gr
+#, fuzzy
 msgid "Greek / Ελληνικά"
-msgstr ""
+msgstr "Grego / Ελληνικά"
 
 #. module: hr_employee_language
 #: model_terms:ir.ui.view,arch_db:hr_employee_language.view_hr_employee_language_search
+#, fuzzy
 msgid "Group By"
-msgstr ""
+msgstr "Agrupar por"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__gu_in
+#, fuzzy
 msgid "Gujarati / ગુજરાતી"
-msgstr ""
+msgstr "Gujarati / ગુજરાતી"
 
 #. module: hr_employee_language
 #: model:ir.model,name:hr_employee_language.model_hr_employee_language
+#, fuzzy
 msgid "HR Employee Language"
-msgstr ""
+msgstr "Idioma do empregado"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__he_il
+#, fuzzy
 msgid "Hebrew / עברית"
-msgstr ""
+msgstr "Hebreo / עברית"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__hi_in
+#, fuzzy
 msgid "Hindi / हिंदी"
-msgstr ""
+msgstr "Hindi / हिंदी"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__hu_hu
+#, fuzzy
 msgid "Hungarian / Magyar"
-msgstr ""
+msgstr "Húngaro / Magyar"
 
 #. module: hr_employee_language
 #: model:ir.model.fields,field_description:hr_employee_language.field_hr_employee_language__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__id_id
+#, fuzzy
 msgid "Indonesian / Bahasa Indonesia"
-msgstr ""
+msgstr "Indonesio / Bahasa Indonesia"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__it_it
+#, fuzzy
 msgid "Italian / Italiano"
-msgstr ""
+msgstr "Italiano / Italiano"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__ja_jp
+#, fuzzy
 msgid "Japanese / 日本語"
-msgstr ""
+msgstr "Xaponés / 日本語"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__kab_dz
+#, fuzzy
 msgid "Kabyle / Taqbaylit"
-msgstr ""
+msgstr "Cabila / Taqbaylit"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__km_kh
+#, fuzzy
 msgid "Khmer / ភាសាខ្មែរ"
-msgstr ""
+msgstr "Khmer / ភាសាខ្មែរ"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__ko_kp
+#, fuzzy
 msgid "Korean (KP) / 한국어 (KP)"
-msgstr ""
+msgstr "Coreano (KP) / 한국어 (KP)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__ko_kr
+#, fuzzy
 msgid "Korean (KR) / 한국어 (KR)"
-msgstr ""
+msgstr "Coreano (KR) / 한국어 (KR)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields,field_description:hr_employee_language.field_hr_employee_language__name
 #: model_terms:ir.ui.view,arch_db:hr_employee_language.view_hr_employee_language_form
 #: model_terms:ir.ui.view,arch_db:hr_employee_language.view_hr_employee_language_search
+#, fuzzy
 msgid "Language"
-msgstr ""
+msgstr "Idioma"
 
 #. module: hr_employee_language
 #: model:ir.actions.act_window,name:hr_employee_language.open_view_hr_employee_language_form
 #: model:ir.model.fields,field_description:hr_employee_language.field_hr_employee__language_ids
 #: model:ir.ui.menu,name:hr_employee_language.menu_open_view_hr_employee_language_form
 #: model_terms:ir.ui.view,arch_db:hr_employee_language.hr_employee_form
+#, fuzzy
 msgid "Languages"
-msgstr ""
+msgstr "Idiomas"
 
 #. module: hr_employee_language
 #: model:ir.model.fields,help:hr_employee_language.field_hr_employee__language_ids
+#, fuzzy
 msgid "Languages of this employee"
-msgstr ""
+msgstr "Idiomas deste empregado"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__lo_la
+#, fuzzy
 msgid "Lao / ພາສາລາວ"
-msgstr ""
+msgstr "Lao / ພາສາລາວ"
 
 #. module: hr_employee_language
 #: model:ir.model.fields,field_description:hr_employee_language.field_hr_employee_language__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: hr_employee_language
 #: model:ir.model.fields,field_description:hr_employee_language.field_hr_employee_language__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__lv_lv
+#, fuzzy
 msgid "Latvian / latviešu valoda"
-msgstr ""
+msgstr "Letón / latviešu valoda"
 
 #. module: hr_employee_language
 #: model:ir.model.fields,field_description:hr_employee_language.field_hr_employee_language__can_listen
+#, fuzzy
 msgid "Listen"
-msgstr ""
+msgstr "Escoitar"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__lt_lt
+#, fuzzy
 msgid "Lithuanian / Lietuvių kalba"
-msgstr ""
+msgstr "Lituano / Lietuvių kalba"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__lb_lu
+#, fuzzy
 msgid "Luxembourgish"
-msgstr ""
+msgstr "Luxemburgués"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__mk_mk
+#, fuzzy
 msgid "Macedonian / македонски јазик"
-msgstr ""
+msgstr "Macedonio / македонски јазик"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__ms_my
+#, fuzzy
 msgid "Malay / Bahasa Melayu"
-msgstr ""
+msgstr "Malaio / Bahasa Melayu"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__ml_in
+#, fuzzy
 msgid "Malayalam / മലയാളം"
-msgstr ""
+msgstr "Malayalam / മലയാളം"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__mn_mn
+#, fuzzy
 msgid "Mongolian / монгол"
-msgstr ""
+msgstr "Mongol / монгол"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__nb_no
+#, fuzzy
 msgid "Norwegian Bokmål / Norsk bokmål"
-msgstr ""
+msgstr "Noruegués bokmål / Norsk bokmål"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__fa_ir
+#, fuzzy
 msgid "Persian / فارسی"
-msgstr ""
+msgstr "Persa / فارسی"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__pl_pl
+#, fuzzy
 msgid "Polish / Język polski"
-msgstr ""
+msgstr "Polaco / Język polski"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__pt_ao
+#, fuzzy
 msgid "Portuguese (AO) / Português (AO)"
-msgstr ""
+msgstr "Portugués (AO) / Português (AO)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__pt_br
+#, fuzzy
 msgid "Portuguese (BR) / Português (BR)"
-msgstr ""
+msgstr "Portugués (BR) / Português (BR)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__pt_pt
+#, fuzzy
 msgid "Portuguese / Português"
-msgstr ""
+msgstr "Portugués / Português"
 
 #. module: hr_employee_language
 #: model:ir.model.fields,field_description:hr_employee_language.field_hr_employee_language__can_read
+#, fuzzy
 msgid "Read"
-msgstr ""
+msgstr "Ler"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__ro_ro
+#, fuzzy
 msgid "Romanian / română"
-msgstr ""
+msgstr "Romanés / română"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__ru_ru
+#, fuzzy
 msgid "Russian / русский язык"
-msgstr ""
+msgstr "Ruso / русский язык"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__sr@cyrl
+#, fuzzy
 msgid "Serbian (Cyrillic) / српски"
-msgstr ""
+msgstr "Serbio (cirílico) / српски"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__sr@latin
+#, fuzzy
 msgid "Serbian (Latin) / srpski"
-msgstr ""
+msgstr "Serbio (latino) / srpski"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__sk_sk
+#, fuzzy
 msgid "Slovak / Slovenský jazyk"
-msgstr ""
+msgstr "Eslovaco / Slovenský jazyk"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__sl_si
+#, fuzzy
 msgid "Slovenian / slovenščina"
-msgstr ""
+msgstr "Esloveno / slovenščina"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__es_ar
+#, fuzzy
 msgid "Spanish (AR) / Español (AR)"
-msgstr ""
+msgstr "Español (AR) / Español (AR)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__es_bo
+#, fuzzy
 msgid "Spanish (BO) / Español (BO)"
-msgstr ""
+msgstr "Español (BO) / Español (BO)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__es_cl
+#, fuzzy
 msgid "Spanish (CL) / Español (CL)"
-msgstr ""
+msgstr "Español (CL) / Español (CL)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__es_co
+#, fuzzy
 msgid "Spanish (CO) / Español (CO)"
-msgstr ""
+msgstr "Español (CO) / Español (CO)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__es_cr
+#, fuzzy
 msgid "Spanish (CR) / Español (CR)"
-msgstr ""
+msgstr "Castelán (CR) / Español (CR)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__es_do
+#, fuzzy
 msgid "Spanish (DO) / Español (DO)"
-msgstr ""
+msgstr "Castelán (DO) / Español (DO)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__es_ec
+#, fuzzy
 msgid "Spanish (EC) / Español (EC)"
-msgstr ""
+msgstr "Castelán (EC) / Español (EC)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__es_gt
+#, fuzzy
 msgid "Spanish (GT) / Español (GT)"
-msgstr ""
+msgstr "Castelán (GT) / Español (GT)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__es_419
+#, fuzzy
 msgid "Spanish (Latin America) / Español (América Latina)"
-msgstr ""
+msgstr "Castelán (América Latina) / Español (América Latina)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__es_mx
+#, fuzzy
 msgid "Spanish (MX) / Español (MX)"
-msgstr ""
+msgstr "Castelán (MX) / Español (MX)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__es_pa
+#, fuzzy
 msgid "Spanish (PA) / Español (PA)"
-msgstr ""
+msgstr "Castelán (PA) / Español (PA)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__es_pe
+#, fuzzy
 msgid "Spanish (PE) / Español (PE)"
-msgstr ""
+msgstr "Castelán (PE) / Español (PE)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__es_py
+#, fuzzy
 msgid "Spanish (PY) / Español (PY)"
-msgstr ""
+msgstr "Castelán (PY) / Español (PY)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__es_uy
+#, fuzzy
 msgid "Spanish (UY) / Español (UY)"
-msgstr ""
+msgstr "Castelán (UY) / Español (UY)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__es_ve
+#, fuzzy
 msgid "Spanish (VE) / Español (VE)"
-msgstr ""
+msgstr "Castelán (VE) / Español (VE)"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__es_es
+#, fuzzy
 msgid "Spanish / Español"
-msgstr ""
+msgstr "Castelán / Español"
 
 #. module: hr_employee_language
 #: model:ir.model.fields,field_description:hr_employee_language.field_hr_employee_language__can_speak
+#, fuzzy
 msgid "Speak"
-msgstr ""
+msgstr "Falar"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__sw
+#, fuzzy
 msgid "Swahili / Kiswahili"
-msgstr ""
+msgstr "Suahili / Kiswahili"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__sv_se
+#, fuzzy
 msgid "Swedish / Svenska"
-msgstr ""
+msgstr "Sueco / Svenska"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__tl_ph
+#, fuzzy
 msgid "Tagalog / Filipino"
-msgstr ""
+msgstr "Tagalo / Filipino"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__te_in
+#, fuzzy
 msgid "Telugu / తెలుగు"
-msgstr ""
+msgstr "Telugu / తెలుగు"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__th_th
+#, fuzzy
 msgid "Thai / ภาษาไทย"
-msgstr ""
+msgstr "Tailandés / ภาษาไทย"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__tr_tr
+#, fuzzy
 msgid "Turkish / Türkçe"
-msgstr ""
+msgstr "Turco / Türkçe"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__uk_ua
+#, fuzzy
 msgid "Ukrainian / українська"
-msgstr ""
+msgstr "Ucraíno / українська"
 
 #. module: hr_employee_language
 #: model:ir.model.fields.selection,name:hr_employee_language.selection__hr_employee_language__name__vi_vn
+#, fuzzy
 msgid "Vietnamese / Tiếng Việt"
-msgstr ""
+msgstr "Vietnamita / Tiếng Việt"
 
 #. module: hr_employee_language
 #: model:ir.model.fields,field_description:hr_employee_language.field_hr_employee_language__can_write
+#, fuzzy
 msgid "Write"
-msgstr ""
+msgstr "Escribir"
