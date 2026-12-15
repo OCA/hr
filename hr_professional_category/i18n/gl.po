@@ -6,89 +6,106 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 19:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: hr_professional_category
 #: model:ir.model.fields,field_description:hr_professional_category.field_hr_professional_category__active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: hr_professional_category
 #: model_terms:ir.ui.view,arch_db:hr_professional_category.hr_professional_category_tree_view_form
 #: model_terms:ir.ui.view,arch_db:hr_professional_category.hr_professional_category_view_search
+#, fuzzy
 msgid "Archived"
-msgstr ""
+msgstr "Arquivado"
 
 #. module: hr_professional_category
 #: model_terms:ir.actions.act_window,help:hr_professional_category.hr_professional_category_action
+#, fuzzy
 msgid "Click to create a Professional Category."
-msgstr ""
+msgstr "Faga clic para crear unha categoría profesional."
 
 #. module: hr_professional_category
 #: model:ir.model.fields,field_description:hr_professional_category.field_hr_professional_category__code
+#, fuzzy
 msgid "Code"
-msgstr ""
+msgstr "Código"
 
 #. module: hr_professional_category
 #: model:ir.model.fields,field_description:hr_professional_category.field_hr_professional_category__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: hr_professional_category
 #: model:ir.model,name:hr_professional_category.model_hr_contract
+#, fuzzy
 msgid "Contract"
-msgstr ""
+msgstr "Contrato"
 
 #. module: hr_professional_category
 #: model:ir.model.fields,field_description:hr_professional_category.field_hr_professional_category__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: hr_professional_category
 #: model:ir.model.fields,field_description:hr_professional_category.field_hr_professional_category__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: hr_professional_category
 #: model:ir.model.fields,field_description:hr_professional_category.field_hr_professional_category__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: hr_professional_category
 #: model:ir.model.fields,field_description:hr_professional_category.field_hr_professional_category__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: hr_professional_category
 #: model:ir.model.fields,field_description:hr_professional_category.field_hr_professional_category__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: hr_professional_category
 #: model:ir.model.fields,field_description:hr_professional_category.field_hr_professional_category__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: hr_professional_category
 #: model:ir.model.fields,field_description:hr_professional_category.field_hr_professional_category__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: hr_professional_category
 #: model:ir.ui.menu,name:hr_professional_category.menu_hr_professional_category_action
+#, fuzzy
 msgid "Professional Categories"
-msgstr ""
+msgstr "Categorías profesionais"
 
 #. module: hr_professional_category
 #: model:ir.actions.act_window,name:hr_professional_category.hr_professional_category_action
 #: model:ir.model,name:hr_professional_category.model_hr_professional_category
 #: model:ir.model.fields,field_description:hr_professional_category.field_hr_contract__professional_category_id
 #: model_terms:ir.ui.view,arch_db:hr_professional_category.hr_contract_view_search
+#, fuzzy
 msgid "Professional Category"
-msgstr ""
+msgstr "Categoría profesional"
