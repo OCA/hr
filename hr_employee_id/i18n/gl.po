@@ -6,97 +6,117 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 19:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: hr_employee_id
 #: model:ir.model.fields,field_description:hr_employee_id.field_res_company__employee_id_random_digits
 #: model:ir.model.fields,field_description:hr_employee_id.field_res_config_settings__employee_id_random_digits
+#, fuzzy
 msgid "# of Digits"
-msgstr ""
+msgstr "Nº de díxitos"
 
 #. module: hr_employee_id
 #: model:ir.model,name:hr_employee_id.model_res_company
+#, fuzzy
 msgid "Companies"
-msgstr ""
+msgstr "Empresas"
 
 #. module: hr_employee_id
 #: model:ir.model,name:hr_employee_id.model_res_config_settings
+#, fuzzy
 msgid "Config Settings"
-msgstr ""
+msgstr "Axustes de configuración"
 
 #. module: hr_employee_id
 #: model:ir.model,name:hr_employee_id.model_hr_employee
+#, fuzzy
 msgid "Employee"
-msgstr ""
+msgstr "Empregado"
 
 #. module: hr_employee_id
 #: model_terms:ir.ui.view,arch_db:hr_employee_id.res_config_settings_view_form
+#, fuzzy
 msgid "Employee Identifier"
-msgstr ""
+msgstr "Identificador de empregado"
 
 #. module: hr_employee_id
 #: model:ir.model.fields,field_description:hr_employee_id.field_res_company__employee_id_gen_method
 #: model:ir.model.fields,field_description:hr_employee_id.field_res_config_settings__employee_id_gen_method
+#, fuzzy
 msgid "Generation Method"
-msgstr ""
+msgstr "Método de xeración"
 
 #. module: hr_employee_id
 #: model:ir.model.fields,field_description:hr_employee_id.field_hr_employee__identification_id
 #: model_terms:ir.ui.view,arch_db:hr_employee_id.view_employee_form
+#, fuzzy
 msgid "Identification No"
-msgstr ""
+msgstr "Nº de identificación"
 
 #. module: hr_employee_id
 #: model:ir.model.fields,field_description:hr_employee_id.field_res_company__employee_id_sequence
 #: model:ir.model.fields,field_description:hr_employee_id.field_res_config_settings__employee_id_sequence
+#, fuzzy
 msgid "Identifier Sequence"
-msgstr ""
+msgstr "Identificador de secuencia"
 
 #. module: hr_employee_id
 #: model:ir.model.fields,help:hr_employee_id.field_res_company__employee_id_random_digits
 #: model:ir.model.fields,help:hr_employee_id.field_res_config_settings__employee_id_random_digits
+#, fuzzy
 msgid "Number of digits in employee identifier"
-msgstr ""
+msgstr "Número de díxitos que compoñen o identificador de empregado"
 
 #. module: hr_employee_id
 #: model:ir.model.fields,help:hr_employee_id.field_res_company__employee_id_sequence
 #: model:ir.model.fields,help:hr_employee_id.field_res_config_settings__employee_id_sequence
+#, fuzzy
 msgid "Pattern to be used for employee identifier generation"
-msgstr ""
+msgstr "Patrón que se debe usar para a xeración do identificador de empregado"
 
 #. module: hr_employee_id
 #: model:ir.model.fields.selection,name:hr_employee_id.selection__res_company__employee_id_gen_method__random
+#, fuzzy
 msgid "Random"
-msgstr ""
+msgstr "Aleatorio"
 
 #. module: hr_employee_id
 #: model_terms:ir.ui.view,arch_db:hr_employee_id.res_config_settings_view_form
+#, fuzzy
 msgid "Select &amp; configure default employee identifier generation scheme"
 msgstr ""
+"Seleccione &amp; configure o método predeterminado de xeración do "
+"identificador de empregado"
 
 #. module: hr_employee_id
 #: model:ir.model.fields.selection,name:hr_employee_id.selection__res_company__employee_id_gen_method__sequence
+#, fuzzy
 msgid "Sequence"
-msgstr ""
+msgstr "Secuencia"
 
 #. module: hr_employee_id
 #: model:ir.model.constraint,message:hr_employee_id.constraint_hr_employee_identification_id_uniq
+#, fuzzy
 msgid "The Employee Number must be unique across the company(s)."
-msgstr ""
+msgstr "O número de empregado debe ser único nas empresas."
 
 #. module: hr_employee_id
 #. odoo-python
 #: code:addons/hr_employee_id/models/hr_employee.py:0
+#, fuzzy
 msgid "Unable to generate unique Employee ID in %d steps."
-msgstr ""
+msgstr "Non se pode xerar un ID de empregado único en %d pasos."
 
 #. module: hr_employee_id
 #: model_terms:ir.ui.view,arch_db:hr_employee_id.res_config_settings_view_form
+#, fuzzy
 msgid "Values set here are company-specific."
-msgstr ""
+msgstr "Os valores estabelecidos aquí son específicos da empresa."
