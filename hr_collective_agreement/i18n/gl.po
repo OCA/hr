@@ -6,62 +6,73 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 19:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: hr_collective_agreement
 #. odoo-python
 #: code:addons/hr_collective_agreement/models/collective_agreement.py:0
+#, fuzzy
 msgid "%s (copy)"
-msgstr ""
+msgstr "%s (copia)"
 
 #. module: hr_collective_agreement
 #: model_terms:ir.ui.view,arch_db:hr_collective_agreement.view_form_collective_agreement
+#, fuzzy
 msgid "Activate"
-msgstr ""
+msgstr "Activar"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement__active
 #: model:ir.model.fields.selection,name:hr_collective_agreement.selection__collective_agreement__state__active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: hr_collective_agreement
 #: model:ir.actions.server,name:hr_collective_agreement.action_collective_agreement_cancel
 #: model_terms:ir.ui.view,arch_db:hr_collective_agreement.view_form_collective_agreement
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields.selection,name:hr_collective_agreement.selection__collective_agreement__state__cancelled
+#, fuzzy
 msgid "Cancelled"
-msgstr ""
+msgstr "Cancelado"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement__code
+#, fuzzy
 msgid "Code"
-msgstr ""
+msgstr "Código"
 
 #. module: hr_collective_agreement
 #: model:ir.model,name:hr_collective_agreement.model_collective_agreement
 #: model_terms:ir.ui.view,arch_db:hr_collective_agreement.view_form_collective_agreement
+#, fuzzy
 msgid "Collective Agreement"
-msgstr ""
+msgstr "Convenio colectivo"
 
 #. module: hr_collective_agreement
 #: model:ir.model,name:hr_collective_agreement.model_collective_agreement_official_publication
+#, fuzzy
 msgid "Collective Agreement Official Publication"
-msgstr ""
+msgstr "Publicación oficial do convenio colectivo"
 
 #. module: hr_collective_agreement
 #: model:ir.model,name:hr_collective_agreement.model_collective_agreement_scope
+#, fuzzy
 msgid "Collective Agreement Scope"
-msgstr ""
+msgstr "Ámbito do convenio colectivo"
 
 #. module: hr_collective_agreement
 #: model:ir.actions.act_window,name:hr_collective_agreement.action_collective_agreement
@@ -69,197 +80,238 @@ msgstr ""
 #: model:ir.ui.menu,name:hr_collective_agreement.menu_collective_agreement_root
 #: model_terms:ir.ui.view,arch_db:hr_collective_agreement.view_collective_agreement_search
 #: model_terms:ir.ui.view,arch_db:hr_collective_agreement.view_list_collective_agreement
+#, fuzzy
 msgid "Collective Agreements"
-msgstr ""
+msgstr "Convenios colectivos"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement__create_uid
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement_official_publication__create_uid
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement_scope__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement__create_date
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement_official_publication__create_date
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement_scope__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement__display_name
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement_official_publication__display_name
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement_scope__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields.selection,name:hr_collective_agreement.selection__collective_agreement__state__draft
+#, fuzzy
 msgid "Draft"
-msgstr ""
+msgstr "Borrador"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement__end_date
+#, fuzzy
 msgid "End Date"
-msgstr ""
+msgstr "Data de finalización"
 
 #. module: hr_collective_agreement
 #: model:ir.actions.server,name:hr_collective_agreement.action_collective_agreement_finish
 #: model_terms:ir.ui.view,arch_db:hr_collective_agreement.view_form_collective_agreement
+#, fuzzy
 msgid "Finish"
-msgstr ""
+msgstr "Finalizar"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields.selection,name:hr_collective_agreement.selection__collective_agreement__state__finished
+#, fuzzy
 msgid "Finished"
-msgstr ""
+msgstr "Terminado"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement__id
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement_official_publication__id
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement_scope__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement__write_uid
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement_official_publication__write_uid
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement_scope__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement__write_date
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement_official_publication__write_date
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement_scope__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement__name
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement_official_publication__name
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement_scope__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: hr_collective_agreement
 #: model_terms:ir.ui.view,arch_db:hr_collective_agreement.view_collective_agreement_search
+#, fuzzy
 msgid "Name or Code"
-msgstr ""
+msgstr "Nome ou código"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement__observations
 #: model_terms:ir.ui.view,arch_db:hr_collective_agreement.view_form_collective_agreement
+#, fuzzy
 msgid "Observations"
-msgstr ""
+msgstr "Observacións"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement__official_publication_id
+#, fuzzy
 msgid "Official Publication"
-msgstr ""
+msgstr "Publicación oficial"
 
 #. module: hr_collective_agreement
 #: model:ir.actions.act_window,name:hr_collective_agreement.action_collective_agreement_official_publication
 #: model:ir.ui.menu,name:hr_collective_agreement.menu_collective_agreement_official_publication
+#, fuzzy
 msgid "Official Publications"
-msgstr ""
+msgstr "Publicacións oficiais"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement__partner_ids
 #: model_terms:ir.ui.view,arch_db:hr_collective_agreement.view_form_collective_agreement
+#, fuzzy
 msgid "Partners"
-msgstr ""
+msgstr "Contactos"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement__publication_date
+#, fuzzy
 msgid "Publication Date"
-msgstr ""
+msgstr "Data de publicación"
 
 #. module: hr_collective_agreement
 #: model_terms:ir.ui.view,arch_db:hr_collective_agreement.view_form_collective_agreement
+#, fuzzy
 msgid "Reset to Draft"
-msgstr ""
+msgstr "Restablecer a borrador"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement__scope_id
+#, fuzzy
 msgid "Scope"
-msgstr ""
+msgstr "Ámbito"
 
 #. module: hr_collective_agreement
 #: model:ir.actions.act_window,name:hr_collective_agreement.action_collective_agreement_scope
 #: model:ir.ui.menu,name:hr_collective_agreement.menu_collective_agreement_scope
+#, fuzzy
 msgid "Scopes"
-msgstr ""
+msgstr "Ámbitos"
 
 #. module: hr_collective_agreement
 #: model:ir.model.fields,field_description:hr_collective_agreement.field_collective_agreement__state
+#, fuzzy
 msgid "State"
-msgstr ""
+msgstr "Estado"
 
 #. module: hr_collective_agreement
 #: model_terms:ir.ui.view,arch_db:hr_collective_agreement.view_form_collective_agreement
+#, fuzzy
 msgid ""
 "The agreement validity period has not ended yet. Do you want to finish it "
 "anyway?"
 msgstr ""
+"O período de validez do convenio aínda non rematou. Quere finalizalo de "
+"todos os xeitos?"
 
 #. module: hr_collective_agreement
 #: model:ir.model.constraint,message:hr_collective_agreement.constraint_collective_agreement_code_uniq
+#, fuzzy
 msgid "The code must be unique"
-msgstr ""
+msgstr "O código ten que ser único"
 
 #. module: hr_collective_agreement
 #. odoo-python
 #: code:addons/hr_collective_agreement/models/collective_agreement.py:0
+#, fuzzy
 msgid ""
 "The collective agreements \"%s\" cannot be activated because their end date "
 "has already passed."
 msgstr ""
+"Os convenios colectivos \"%s\" non se poden activar porque a súa data de "
+"finalización xa pasou."
 
 #. module: hr_collective_agreement
 #. odoo-python
 #: code:addons/hr_collective_agreement/models/collective_agreement.py:0
+#, fuzzy
 msgid ""
 "The collective agreements \"%s\" cannot be cancelled because they are "
 "already finished or cancelled."
 msgstr ""
+"Os convenios colectivos \"%s\" non se poden cancelar porque xa están "
+"finalizados ou cancelados."
 
 #. module: hr_collective_agreement
 #. odoo-python
 #: code:addons/hr_collective_agreement/models/collective_agreement.py:0
+#, fuzzy
 msgid ""
 "The collective agreements \"%s\" cannot be finished because they are not in "
 "active state."
 msgstr ""
+"Os convenios colectivos \"%s\" non se poden finalizar porque non están "
+"activos."
 
 #. module: hr_collective_agreement
 #. odoo-python
 #: code:addons/hr_collective_agreement/models/collective_agreement.py:0
+#, fuzzy
 msgid "The end date cannot be earlier than the publication date."
-msgstr ""
+msgstr "A data de finalización non pode ser anterior á data de publicación."
 
 #. module: hr_collective_agreement
 #: model:ir.model.constraint,message:hr_collective_agreement.constraint_collective_agreement_name_uniq
+#, fuzzy
 msgid "The name must be unique"
-msgstr ""
+msgstr "O nome debe ser único"
 
 #. module: hr_collective_agreement
 #: model:ir.model.constraint,message:hr_collective_agreement.constraint_collective_agreement_official_publication_name_uniq
 #: model:ir.model.constraint,message:hr_collective_agreement.constraint_collective_agreement_scope_name_uniq
+#, fuzzy
 msgid "The name must be unique."
-msgstr ""
+msgstr "O nome debe ser único."
 
 #. module: hr_collective_agreement
 #: model_terms:ir.ui.view,arch_db:hr_collective_agreement.view_form_collective_agreement
+#, fuzzy
 msgid "This agreement has linked partners. Do you want to cancel it anyway?"
-msgstr ""
+msgstr "Este convenio ten socios vinculados. Desexa cancelalo igualmente?"
 
 #. module: hr_collective_agreement
 #: model_terms:ir.ui.view,arch_db:hr_collective_agreement.view_list_collective_agreement
+#, fuzzy
 msgid "Update agreement states"
-msgstr ""
+msgstr "Actualizar estado dos convenios"
