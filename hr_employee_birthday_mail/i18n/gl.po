@@ -6,16 +6,19 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 19:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: hr_employee_birthday_mail
 #: model:mail.template,body_html:hr_employee_birthday_mail.email_template_birthday_1
+#, fuzzy
 msgid ""
 "<div style=\"background-color:#f2f3f5; padding:20px;\">\n"
 "                <h2 style=\"color:#4267b2; text-align:center;\">Happy Birthday, <t t-out=\"object.name\"/>!</h2>\n"
@@ -25,9 +28,25 @@ msgid ""
 "            </div>\n"
 "        "
 msgstr ""
+"<div style=\"background-color:#f2f3f5; padding:20px;\">\n"
+"                <h2 style=\"color:#4267b2; text-align:center;\">Feliz "
+"aniversario, <t t-out=\"object.name\"/>!</h2>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Outra volta "
+"ao redor do sol e non aparentas nin un día máis! Desexámosche un día "
+"fantástico cheo de alegría e sorpresas. Que este ano te achegue aos teus "
+"soños e te bendiga con abundancia e ledicia. 🎉</p>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Lembra que "
+"non te estás facendo maior, estás gañando experiencia. E con cada ano que "
+"pasa, convérteste nun membro máis valioso do noso equipo. Por un aniversario "
+"incrible e un ano cheo de aventuras! 🥳</p>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Parabéns "
+"polo teu día tan especial, <t t-out=\"object.name\"/>!</p>\n"
+"            </div>\n"
+"        "
 
 #. module: hr_employee_birthday_mail
 #: model:mail.template,body_html:hr_employee_birthday_mail.email_template_birthday_3
+#, fuzzy
 msgid ""
 "<div style=\"background-color:#f2f3f5; padding:20px;\">\n"
 "                <h2 style=\"color:#4267b2; text-align:center;\">🎂 Hey there, <t t-out=\"object.name\"/>! It's Your Special Day! 🎂</h2>\n"
@@ -38,9 +57,31 @@ msgid ""
 "            </div>\n"
 "        "
 msgstr ""
+"<div style=\"background-color:#f2f3f5; padding:20px;\">\n"
+"                <h2 style=\"color:#4267b2; text-align:center;\">🎂 Ola, <t t-"
+"out=\"object.name\"/>! É o teu día especial! 🎂</h2>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Os "
+"aniversarios son a forma que ten a natureza de dicirnos que comamos máis "
+"pastel e xeado. E, como resulta que hoxe é o teu aniversario, pensamos que "
+"mereces comer todo o que queiras!</p>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Hoxe non só "
+"celebramos o teu aniversario. Celebramos a ti: a parte inestimable do noso "
+"equipo, quen trae a alegría, quen resolve os problemas, o raio de sol na "
+"oficina.</p>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Neste día, "
+"desexamos que goces de todas as cousas marabillosas que a vida ofrece e que "
+"o pases facendo o que máis che gusta. Lembra que hoxe só importas ti. "
+"Asegúrate de gozalo ao máximo!</p>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Así que "
+"ponte cómodo, relaxa e deixa que corran as boas vibracións. Feliz "
+"aniversario, <t t-out=\"object.name\"/>! Desexamos que este día non che "
+"traia máis que alegría e felicidade. 🥳🎉</p>\n"
+"            </div>\n"
+"        "
 
 #. module: hr_employee_birthday_mail
 #: model:mail.template,body_html:hr_employee_birthday_mail.email_template_coworkers_3
+#, fuzzy
 msgid ""
 "<div style=\"background-color:#f2f3f5; padding:20px;\">\n"
 "                <h2 style=\"color:#4267b2; text-align:center;\">🎂 It's Time to Celebrate: <t t-out=\"ctx['birthday_employee']\"/>'s Birthday!</h2>\n"
@@ -54,9 +95,30 @@ msgid ""
 "            </div>\n"
 "        "
 msgstr ""
+"<div style=\"background-color:#f2f3f5; padding:20px;\">\n"
+"                <h2 style=\"color:#4267b2; text-align:center;\">🎂 É hora de "
+"celebrar: o aniversario de <t t-out=\"ctx['birthday_employee']\"/>!</h2>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Ola, <t t-"
+"out=\"object.name\"/>!</p>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Hoxe "
+"celebramos o aniversario dun membro moi valioso do equipo, <b>\n"
+"                    <t t-out=\"ctx['birthday_employee']\"/>\n"
+"                </b>. </p>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Este é un "
+"día especial, e animámosche a achegarte e desexarlle un «Feliz aniversario». "
+"Un pequeno xesto pode marcar unha gran diferenza! </p>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Fagamos que "
+"este día sexa memorable para <t t-out=\"ctx['birthday_employee']\"/>! 🎉🎁</"
+"p>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Lembra que o "
+"noso equipo é a nosa maior forza. Grazas por contribuír a este marabilloso "
+"ambiente de traballo!</p>\n"
+"            </div>\n"
+"        "
 
 #. module: hr_employee_birthday_mail
 #: model:mail.template,body_html:hr_employee_birthday_mail.email_template_coworkers_1
+#, fuzzy
 msgid ""
 "<div style=\"background-color:#f2f3f5; padding:20px;\">\n"
 "                <h2 style=\"color:#4267b2; text-align:center;\">🎉 Birthday Alert 🎉</h2>\n"
@@ -69,9 +131,28 @@ msgid ""
 "            </div>\n"
 "        "
 msgstr ""
+"<div style=\"background-color:#f2f3f5; padding:20px;\">\n"
+"                <h2 style=\"color:#4267b2; text-align:center;\">🎉 Aviso de "
+"aniversario 🎉</h2>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Ola <t t-"
+"out=\"object.name\"/>,</p>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Hoxe hai "
+"algo diferente, verdade? Hai un brillo extra no aire e unha alegría nos "
+"nosos pasos. Pregúntaste por que?</p>\n"
+"                <p style=\"font-size:16px; text-align:center;\">É porque "
+"hoxe é o aniversario de <b>\n"
+"                    <t t-out=\"ctx['birthday_employee']\"/>\n"
+"                </b>! 🎂</p>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Así que hoxe "
+"subamos a alegría e a celebración na oficina. Non te esquezas de desexarlle "
+"un feliz aniversario e de facer que este día sexa aínda máis especial! 🎈🎁</"
+"p>\n"
+"            </div>\n"
+"        "
 
 #. module: hr_employee_birthday_mail
 #: model:mail.template,body_html:hr_employee_birthday_mail.email_template_coworkers_2
+#, fuzzy
 msgid ""
 "<div style=\"background-color:#f2f3f5; padding:20px;\">\n"
 "                <h2 style=\"color:#4267b2; text-align:center;\">🎉 Birthday Alert: <t t-out=\"ctx['birthday_employee']\"/> is another year wiser! 🎉</h2>\n"
@@ -83,9 +164,31 @@ msgid ""
 "            </div>\n"
 "        "
 msgstr ""
+"<div style=\"background-color:#f2f3f5; padding:20px;\">\n"
+"                <h2 style=\"color:#4267b2; text-align:center;\">🎉 Aviso de "
+"aniversario: <t t-out=\"ctx['birthday_employee']\"/> cumpre un ano máis! 🎉</"
+"h2>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Ola, <t t-"
+"out=\"object.name\"/>,</p>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Sabes que? "
+"Hoxe temos a sorte de ter un aniversario entre nós! Si, hoxe é o gran día de "
+"<b><t t-out=\"ctx['birthday_employee']\"/></b>!</p>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Cando "
+"poidas, toma un momento para enviarlle os teus mellores desexos e contribuír "
+"a un ambiente positivo hoxe. Lembra que mesmo un simple «Feliz aniversario» "
+"pode alegrarlle o día a alguén!</p>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Axudemos "
+"todos a que <t t-out=\"ctx['birthday_employee']\"/> se sinta valorado e "
+"recoñecido no seu día especial! 🎈🎁</p>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Grazas polo "
+"teu esforzo continuo para facer do noso lugar de traballo un ambiente de "
+"apoio e amizade!</p>\n"
+"            </div>\n"
+"        "
 
 #. module: hr_employee_birthday_mail
 #: model:mail.template,body_html:hr_employee_birthday_mail.email_template_birthday_2
+#, fuzzy
 msgid ""
 "<div style=\"background-color:#f2f3f5; padding:20px;\">\n"
 "                <h2 style=\"color:#4267b2; text-align:center;\">🎉 Let's Celebrate, <t t-out=\"object.name\"/>! 🎉</h2>\n"
@@ -96,110 +199,154 @@ msgid ""
 "            </div>\n"
 "        "
 msgstr ""
+"<div style=\"background-color:#f2f3f5; padding:20px;\">\n"
+"                <h2 style=\"color:#4267b2; text-align:center;\">🎉 Imos "
+"celebrar, <t t-out=\"object.name\"/>! 🎉</h2>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Hoxe non "
+"celebramos un aniversario calquera, senón o TEU aniversario: o día en que "
+"unha persoa verdadeiramente excepcional chegou a este mundo.</p>\n"
+"                <p style=\"font-size:16px; text-align:center;\">A idade só é "
+"un número, e as engurras son simplemente onde estiveron os sorrisos. Lembra "
+"que non te fas maior, simplemente estás a converterte nun clásico!</p>\n"
+"                <p style=\"font-size:16px; text-align:center;\">O teu "
+"aniversario é un fito especial nesta viaxe da vida, e alegrámonos de "
+"compartilo contigo. Hoxe trátase de celebrar todo o que es e todo o que "
+"serás.</p>\n"
+"                <p style=\"font-size:16px; text-align:center;\">Así que por "
+"ti, <t t-out=\"object.name\"/>! Desexámosche abundancia de diversión, "
+"alegría e torta no teu día especial. Que teñas un aniversario inesquecible! "
+"🥳🎈</p>\n"
+"            </div>\n"
+"        "
 
 #. module: hr_employee_birthday_mail
 #: model:ir.model.fields,field_description:hr_employee_birthday_mail.field_hr_employee__allow_birthday_wishes
 #: model:ir.model.fields,field_description:hr_employee_birthday_mail.field_res_users__allow_birthday_wishes
+#, fuzzy
 msgid "Allow Birthday Wishes"
-msgstr ""
+msgstr "Permitir desexos de aniversario"
 
 #. module: hr_employee_birthday_mail
 #: model:mail.template,name:hr_employee_birthday_mail.email_template_birthday_1
+#, fuzzy
 msgid "Birthday Email 1"
-msgstr ""
+msgstr "Correo electrónico de aniversario 1"
 
 #. module: hr_employee_birthday_mail
 #: model:mail.template,name:hr_employee_birthday_mail.email_template_birthday_2
+#, fuzzy
 msgid "Birthday Email 2"
-msgstr ""
+msgstr "Correo electrónico de aniversario 2"
 
 #. module: hr_employee_birthday_mail
 #: model:mail.template,name:hr_employee_birthday_mail.email_template_birthday_3
+#, fuzzy
 msgid "Birthday Email 3"
-msgstr ""
+msgstr "Correo electrónico de aniversario 3"
 
 #. module: hr_employee_birthday_mail
 #: model_terms:ir.ui.view,arch_db:hr_employee_birthday_mail.view_employee_form_inherit_birthday_notifications
+#, fuzzy
 msgid "Birthdays Notifications"
-msgstr ""
+msgstr "Notificacións de aniversarios"
 
 #. module: hr_employee_birthday_mail
 #: model:ir.actions.server,name:hr_employee_birthday_mail.ir_cron_check_employee_birthdays_ir_actions_server
+#, fuzzy
 msgid "Check Employee Birthdays"
-msgstr ""
+msgstr "Comprobar os aniversarios dos empregados"
 
 #. module: hr_employee_birthday_mail
 #: model:ir.model.fields,help:hr_employee_birthday_mail.field_hr_employee__allow_birthday_wishes
 #: model:ir.model.fields,help:hr_employee_birthday_mail.field_res_users__allow_birthday_wishes
+#, fuzzy
 msgid ""
 "Check this box if you want to allow birthday wishes from our company and "
 "allow the others to be notified of your birthday."
 msgstr ""
+"Marque esta casilla se desexa permitir que a nosa empresa lle envíe "
+"felicitacións de aniversario e que se notifique o seu aniversario aos demais."
 
 #. module: hr_employee_birthday_mail
 #: model:ir.model.fields,help:hr_employee_birthday_mail.field_hr_employee__notify_others_birthday
 #: model:ir.model.fields,help:hr_employee_birthday_mail.field_res_users__notify_others_birthday
+#, fuzzy
 msgid ""
 "Check this box if you want to be notified about other coworkers' birthdays."
 msgstr ""
+"Marque esta casilla se desexa que se lle notifiquen os aniversarios doutros "
+"compañeiros de traballo."
 
 #. module: hr_employee_birthday_mail
 #: model:mail.template,name:hr_employee_birthday_mail.email_template_coworkers_1
+#, fuzzy
 msgid "Coworker's Birthday Email 1"
-msgstr ""
+msgstr "Aniversario dun compañeiro de traballo - Correo electrónico 1"
 
 #. module: hr_employee_birthday_mail
 #: model:mail.template,name:hr_employee_birthday_mail.email_template_coworkers_2
+#, fuzzy
 msgid "Coworker's Birthday Email 2"
-msgstr ""
+msgstr "Aniversario dun compañeiro de traballo - Correo electrónico 2"
 
 #. module: hr_employee_birthday_mail
 #: model:mail.template,name:hr_employee_birthday_mail.email_template_coworkers_3
+#, fuzzy
 msgid "Coworker's Birthday Email 3"
-msgstr ""
+msgstr "Aniversario dun compañeiro de traballo - Correo electrónico 3"
 
 #. module: hr_employee_birthday_mail
 #: model:ir.model,name:hr_employee_birthday_mail.model_hr_employee
+#, fuzzy
 msgid "Employee"
-msgstr ""
+msgstr "Empregado"
 
 #. module: hr_employee_birthday_mail
 #: model:ir.model.fields,field_description:hr_employee_birthday_mail.field_hr_employee__notify_others_birthday
 #: model:ir.model.fields,field_description:hr_employee_birthday_mail.field_res_users__notify_others_birthday
+#, fuzzy
 msgid "Notify Others Birthday"
-msgstr ""
+msgstr "Notificar o aniversario aos demais"
 
 #. module: hr_employee_birthday_mail
 #: model:ir.model,name:hr_employee_birthday_mail.model_res_users
+#, fuzzy
 msgid "User"
-msgstr ""
+msgstr "Usuario"
 
 #. module: hr_employee_birthday_mail
 #: model:mail.template,subject:hr_employee_birthday_mail.email_template_birthday_2
+#, fuzzy
 msgid "🎂 Celebrating You Today, {{ object.name }}!"
-msgstr ""
+msgstr "🎂 Hoxe celebrámosche, {{ object.name }}!"
 
 #. module: hr_employee_birthday_mail
 #: model:mail.template,subject:hr_employee_birthday_mail.email_template_birthday_1
+#, fuzzy
 msgid "🎂 Happy Birthday, {{ object.name }}!"
-msgstr ""
+msgstr "🎂 Feliz aniversario, {{ object.name }}!"
 
 #. module: hr_employee_birthday_mail
 #: model:mail.template,subject:hr_employee_birthday_mail.email_template_birthday_3
+#, fuzzy
 msgid "🎂 {{ object.name }}!, It's Your Day!"
-msgstr ""
+msgstr "🎂 {{ object.name }}!, é o teu día!"
 
 #. module: hr_employee_birthday_mail
 #: model:mail.template,subject:hr_employee_birthday_mail.email_template_coworkers_1
+#, fuzzy
 msgid "🎉 Birthday Alert: It's {{ ctx['birthday_employee'] }}'s special day!"
 msgstr ""
+"🎉 Alerta de aniversario: é o día especial de {{ ctx['birthday_employee'] }}!"
 
 #. module: hr_employee_birthday_mail
 #: model:mail.template,subject:hr_employee_birthday_mail.email_template_coworkers_2
+#, fuzzy
 msgid "🎉 Cake Alert: {{ ctx['birthday_employee']}}"
-msgstr ""
+msgstr "🎉 Alerta de torta: {{ ctx['birthday_employee']}}"
 
 #. module: hr_employee_birthday_mail
 #: model:mail.template,subject:hr_employee_birthday_mail.email_template_coworkers_3
+#, fuzzy
 msgid "🎉 Time to Celebrate: {{ ctx['birthday_employee'] }}'s Birthday!"
-msgstr ""
+msgstr "🎉 Hora de celebrar: o aniversario de {{ ctx['birthday_employee'] }}!"
