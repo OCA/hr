@@ -6,59 +6,74 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 19:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: hr_employee_service_contract
 #: model:ir.model,name:hr_employee_service_contract.model_hr_employee
+#, fuzzy
 msgid "Employee"
-msgstr ""
+msgstr "Empregado"
 
 #. module: hr_employee_service_contract
 #: model:ir.model.fields,field_description:hr_employee_service_contract.field_hr_employee__first_contract_id
+#, fuzzy
 msgid "First Contract"
-msgstr ""
+msgstr "Primeiro contrato"
 
 #. module: hr_employee_service_contract
 #: model:ir.model.fields,help:hr_employee_service_contract.field_hr_employee__first_contract_id
+#, fuzzy
 msgid "First contract of the employee"
-msgstr ""
+msgstr "Primeiro contrato do empregado"
 
 #. module: hr_employee_service_contract
 #: model:ir.model.fields,field_description:hr_employee_service_contract.field_hr_employee__last_contract_id
+#, fuzzy
 msgid "Last Contract"
-msgstr ""
+msgstr "Último contrato"
 
 #. module: hr_employee_service_contract
 #: model:ir.model.fields,help:hr_employee_service_contract.field_hr_employee__last_contract_id
+#, fuzzy
 msgid "Last contract of the employee"
-msgstr ""
+msgstr "Último contrato do empregado"
 
 #. module: hr_employee_service_contract
 #: model:ir.model.fields,field_description:hr_employee_service_contract.field_hr_employee__service_start_date
+#, fuzzy
 msgid "Start Date"
-msgstr ""
+msgstr "Data de inicio"
 
 #. module: hr_employee_service_contract
 #: model:ir.model.fields,help:hr_employee_service_contract.field_hr_employee__service_start_date
+#, fuzzy
 msgid ""
 "Start date is the first day the employee actually works and this date is "
 "used for accrual leave allocations calculation"
 msgstr ""
+"A data de inicio é o primeiro día que o empregado traballa realmente e esta "
+"data utilízase para o cálculo das asignacións de vacacións devengadas"
 
 #. module: hr_employee_service_contract
 #: model:ir.model.fields,field_description:hr_employee_service_contract.field_hr_employee__service_termination_date
+#, fuzzy
 msgid "Termination Date"
-msgstr ""
+msgstr "Data de terminación"
 
 #. module: hr_employee_service_contract
 #: model:ir.model.fields,help:hr_employee_service_contract.field_hr_employee__service_termination_date
+#, fuzzy
 msgid ""
 "Termination date is the last day the employee actually works and this date "
 "is used for accrual leave allocations calculation"
 msgstr ""
+"A data de finalización é o último día que o empregado traballa realmente e "
+"esta data utilízase para o cálculo das asignacións de vacacións devengadas"
