@@ -6,112 +6,133 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 19:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: hr_course
 #: model:ir.model.fields.selection,name:hr_course.selection__hr_course_attendee__result__absent
+#, fuzzy
 msgid "Absent"
-msgstr ""
+msgstr "Ausente"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__message_needaction
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__message_needaction
+#, fuzzy
 msgid "Action Needed"
-msgstr ""
+msgstr "Acción necesaria"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_attendee__active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: hr_course
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_schedule_form_view
+#, fuzzy
 msgid "Assign attendees"
-msgstr ""
+msgstr "Asignar asistentes"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__message_attachment_count
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__message_attachment_count
+#, fuzzy
 msgid "Attachment Count"
-msgstr ""
+msgstr "Número de ficheiros adxuntos"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__attendant_ids
+#, fuzzy
 msgid "Attendant"
-msgstr ""
+msgstr "Asistente"
 
 #. module: hr_course
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_schedule_form_view
+#, fuzzy
 msgid "Attendees"
-msgstr ""
+msgstr "Asistentes"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__authorized_by
+#, fuzzy
 msgid "Authorized By"
-msgstr ""
+msgstr "Autorizado por"
 
 #. module: hr_course
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_schedule_form_view
+#, fuzzy
 msgid "Back to Draft"
-msgstr ""
+msgstr "Devolver a borrador"
 
 #. module: hr_course
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_schedule_form_view
+#, fuzzy
 msgid "Cancel Course"
-msgstr ""
+msgstr "Cancelar curso"
 
 #. module: hr_course
 #: model:ir.model.fields.selection,name:hr_course.selection__hr_course_schedule__state__cancelled
+#, fuzzy
 msgid "Cancelled"
-msgstr ""
+msgstr "Cancelado"
 
 #. module: hr_course
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_schedule_form_view
+#, fuzzy
 msgid "Cancelled Course"
-msgstr ""
+msgstr "Curso cancelado"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__category_id
 #: model_terms:ir.ui.view,arch_db:hr_course.view_course_category_search
+#, fuzzy
 msgid "Category"
-msgstr ""
+msgstr "Categoría"
 
 #. module: hr_course
 #: model:ir.model.constraint,message:hr_course.constraint_hr_course_category_name_uniq
+#, fuzzy
 msgid "Category already exists !"
-msgstr ""
+msgstr "Esta categoría xa existe !"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__comment
+#, fuzzy
 msgid "Comment"
-msgstr ""
+msgstr "Comentario"
 
 #. module: hr_course
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_schedule_form_view
+#, fuzzy
 msgid "Complete Course"
-msgstr ""
+msgstr "Finalizar curso"
 
 #. module: hr_course
 #: model:ir.model.fields.selection,name:hr_course.selection__hr_course_schedule__state__completed
+#, fuzzy
 msgid "Completed"
-msgstr ""
+msgstr "Completado"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__content
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_form_view
+#, fuzzy
 msgid "Content"
-msgstr ""
+msgstr "Contido"
 
 #. module: hr_course
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_schedule_form_view
+#, fuzzy
 msgid "Convocatory"
-msgstr ""
+msgstr "Convocatoria"
 
 #. module: hr_course
 #: model:ir.model,name:hr_course.model_hr_course
@@ -119,59 +140,69 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_form_view
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_schedule_form_view
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_schedule_search_view
+#, fuzzy
 msgid "Course"
-msgstr ""
+msgstr "Curso"
 
 #. module: hr_course
 #: model:ir.model,name:hr_course.model_hr_course_attendee
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__course_attendee_ids
+#, fuzzy
 msgid "Course Attendee"
-msgstr ""
+msgstr "Asistente ao curso"
 
 #. module: hr_course
 #: model:ir.actions.act_window,name:hr_course.open_view_course_category_form
 #: model:ir.ui.menu,name:hr_course.menu_view_course_category_form
 #: model_terms:ir.ui.view,arch_db:hr_course.view_course_category_form
 #: model_terms:ir.ui.view,arch_db:hr_course.view_course_category_search
+#, fuzzy
 msgid "Course Categories"
-msgstr ""
+msgstr "Tipos de cursos"
 
 #. module: hr_course
 #: model:ir.model,name:hr_course.model_hr_course_category
+#, fuzzy
 msgid "Course Category"
-msgstr ""
+msgstr "Tipo de curso"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__cost
+#, fuzzy
 msgid "Course Cost"
-msgstr ""
+msgstr "Custo do curso"
 
 #. module: hr_course
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_schedule_search_view
+#, fuzzy
 msgid "Course Name"
-msgstr ""
+msgstr "Nome do curso"
 
 #. module: hr_course
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_schedule_form_view
+#, fuzzy
 msgid "Course Results"
-msgstr ""
+msgstr "Resultado do curso"
 
 #. module: hr_course
 #: model:ir.model,name:hr_course.model_hr_course_schedule
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__course_schedule_ids
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_attendee__course_schedule_id
+#, fuzzy
 msgid "Course Schedule"
-msgstr ""
+msgstr "Calendario de cursos"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_category__name
+#, fuzzy
 msgid "Course category"
-msgstr ""
+msgstr "Tipo do curso"
 
 #. module: hr_course
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_form_view
+#, fuzzy
 msgid "Course name"
-msgstr ""
+msgstr "Nome do curso"
 
 #. module: hr_course
 #: model:ir.actions.act_window,name:hr_course.action_hr_course
@@ -181,326 +212,384 @@ msgstr ""
 #: model:ir.ui.menu,name:hr_course.menu_hr_course_courses
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_form_view
 #: model_terms:ir.ui.view,arch_db:hr_course.view_hr_employee_form
+#, fuzzy
 msgid "Courses"
-msgstr ""
+msgstr "Cursos"
 
 #. module: hr_course
 #: model:ir.actions.act_window,name:hr_course.action_hr_course_schedule
 #: model:ir.ui.menu,name:hr_course.menu_hr_course_schedule
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_schedule_form_view
+#, fuzzy
 msgid "Courses Schedule"
-msgstr ""
+msgstr "Calendario de cursos"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__create_uid
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_attendee__create_uid
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_category__create_uid
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__create_date
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_attendee__create_date
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_category__create_date
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__currency_id
+#, fuzzy
 msgid "Currency"
-msgstr ""
+msgstr "Moeda"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__display_name
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_attendee__display_name
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_category__display_name
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: hr_course
 #: model:ir.model.fields.selection,name:hr_course.selection__hr_course_schedule__state__draft
+#, fuzzy
 msgid "Draft"
-msgstr ""
+msgstr "Borrador"
 
 #. module: hr_course
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_schedule_form_view
+#, fuzzy
 msgid "Draft Course"
-msgstr ""
+msgstr "Curso en borrador"
 
 #. module: hr_course
 #: model:ir.model,name:hr_course.model_hr_employee
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_attendee__employee_id
+#, fuzzy
 msgid "Employee"
-msgstr ""
+msgstr "Empregado"
 
 #. module: hr_course
 #. odoo-python
 #: code:addons/hr_course/models/hr_course_schedule.py:0
+#, fuzzy
 msgid "Employees removed from this course: <br></br>%s"
-msgstr ""
+msgstr "Empregados eliminados deste curso: <br></br>%s"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_attendee__course_end
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__end_date
+#, fuzzy
 msgid "End Date"
-msgstr ""
+msgstr "Data de finalización"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__evaluation_criteria
+#, fuzzy
 msgid "Evaluation Criteria"
-msgstr ""
+msgstr "Criterios de avaliación"
 
 #. module: hr_course
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_form_view
+#, fuzzy
 msgid "Evaluation criteria"
-msgstr ""
+msgstr "Criterios de avaliación"
 
 #. module: hr_course
 #: model:ir.model.fields.selection,name:hr_course.selection__hr_course_attendee__result__failed
+#, fuzzy
 msgid "Failed"
-msgstr ""
+msgstr "Fallido"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__message_follower_ids
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__message_follower_ids
+#, fuzzy
 msgid "Followers"
-msgstr ""
+msgstr "Seguidores"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__message_partner_ids
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__message_partner_ids
+#, fuzzy
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Seguidores (Contactos)"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__has_message
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__has_message
+#, fuzzy
 msgid "Has Message"
-msgstr ""
+msgstr "Ten unha mensaxe"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__permanence
+#, fuzzy
 msgid "Has Permanence"
-msgstr ""
+msgstr "Ten permanencia"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__id
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_attendee__id
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_category__id
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: hr_course
 #: model:ir.model.fields,help:hr_course.field_hr_course__message_needaction
 #: model:ir.model.fields,help:hr_course.field_hr_course_schedule__message_needaction
+#, fuzzy
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Se está marcada, hai novas mensaxes que requiren a súa atención."
 
 #. module: hr_course
 #: model:ir.model.fields,help:hr_course.field_hr_course__message_has_error
 #: model:ir.model.fields,help:hr_course.field_hr_course_schedule__message_has_error
+#, fuzzy
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Se está marcada, algunhas mensaxes teñen erro de envío."
 
 #. module: hr_course
 #: model:ir.model.fields.selection,name:hr_course.selection__hr_course_schedule__state__in_progress
+#, fuzzy
 msgid "In progress"
-msgstr ""
+msgstr "En curso"
 
 #. module: hr_course
 #: model:ir.model.fields.selection,name:hr_course.selection__hr_course_schedule__state__in_validation
+#, fuzzy
 msgid "In validation"
-msgstr ""
+msgstr "En corrección"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__instructor_ids
+#, fuzzy
 msgid "Instructor"
-msgstr ""
+msgstr "Instrutor"
 
 #. module: hr_course
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_schedule_form_view
+#, fuzzy
 msgid "Internal notes"
-msgstr ""
+msgstr "Notas internas"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__message_is_follower
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__message_is_follower
+#, fuzzy
 msgid "Is Follower"
-msgstr ""
+msgstr "É seguidor"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__write_uid
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_attendee__write_uid
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_category__write_uid
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__write_date
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_attendee__write_date
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_category__write_date
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__message_has_error
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__message_has_error
+#, fuzzy
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Erro de envío de mensaxe"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__message_ids
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__message_ids
+#, fuzzy
 msgid "Messages"
-msgstr ""
+msgstr "Mensaxes"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__name
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_attendee__name
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__note
+#, fuzzy
 msgid "Note"
-msgstr ""
+msgstr "Nota"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__message_needaction_counter
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__message_needaction_counter
+#, fuzzy
 msgid "Number of Actions"
-msgstr ""
+msgstr "Número de accións"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_employee__count_courses
+#, fuzzy
 msgid "Number of courses"
-msgstr ""
+msgstr "Número de cursos"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__message_has_error_counter
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__message_has_error_counter
+#, fuzzy
 msgid "Number of errors"
-msgstr ""
+msgstr "Número de erros"
 
 #. module: hr_course
 #: model:ir.model.fields,help:hr_course.field_hr_course__message_needaction_counter
 #: model:ir.model.fields,help:hr_course.field_hr_course_schedule__message_needaction_counter
+#, fuzzy
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Número de mensaxes que requiren unha acción"
 
 #. module: hr_course
 #: model:ir.model.fields,help:hr_course.field_hr_course__message_has_error_counter
 #: model:ir.model.fields,help:hr_course.field_hr_course_schedule__message_has_error_counter
+#, fuzzy
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Número de mensaxes con erro de envío"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__objective
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_form_view
+#, fuzzy
 msgid "Objective"
-msgstr ""
+msgstr "Obxectivo"
 
 #. module: hr_course
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_schedule_form_view
+#, fuzzy
 msgid "Pass everybody"
-msgstr ""
+msgstr "Aprobar a todos"
 
 #. module: hr_course
 #: model:ir.model.fields.selection,name:hr_course.selection__hr_course_attendee__result__passed
+#, fuzzy
 msgid "Passed"
-msgstr ""
+msgstr "Aprobado"
 
 #. module: hr_course
 #: model:ir.model.fields.selection,name:hr_course.selection__hr_course_attendee__result__pending
+#, fuzzy
 msgid "Pending"
-msgstr ""
+msgstr "Pendente"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__permanence_time
+#, fuzzy
 msgid "Permanence Time"
-msgstr ""
+msgstr "Tempo de permanencia"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__place
+#, fuzzy
 msgid "Place"
-msgstr ""
+msgstr "Lugar"
 
 #. module: hr_course
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_schedule_form_view
+#, fuzzy
 msgid "Rate Course"
-msgstr ""
+msgstr "Cualificar o curso"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_attendee__result
+#, fuzzy
 msgid "Result"
-msgstr ""
+msgstr "Resultado"
 
 #. module: hr_course
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_form_view
+#, fuzzy
 msgid "Schedules"
-msgstr ""
+msgstr "Horarios"
 
 #. module: hr_course
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_schedule_form_view
+#, fuzzy
 msgid "Start Course"
-msgstr ""
+msgstr "Comezar curso"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_attendee__course_start
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__start_date
+#, fuzzy
 msgid "Start Date"
-msgstr ""
+msgstr "Data de inicio"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_attendee__state
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__state
+#, fuzzy
 msgid "State"
-msgstr ""
+msgstr "Estado"
 
 #. module: hr_course
 #. odoo-python
 #: code:addons/hr_course/models/hr_course_schedule.py:0
+#, fuzzy
 msgid "The start date cannot be later than the end date."
-msgstr ""
+msgstr "A data de inicio non pode ser posterior á de fin."
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__training_company_id
+#, fuzzy
 msgid "Training company"
-msgstr ""
+msgstr "Empresa de formación"
 
 #. module: hr_course
 #: model:ir.model.fields.selection,name:hr_course.selection__hr_course_schedule__state__waiting_attendees
+#, fuzzy
 msgid "Waiting attendees"
-msgstr ""
+msgstr "Agardando asistentes"
 
 #. module: hr_course
 #: model:ir.model.fields,field_description:hr_course.field_hr_course__website_message_ids
 #: model:ir.model.fields,field_description:hr_course.field_hr_course_schedule__website_message_ids
+#, fuzzy
 msgid "Website Messages"
-msgstr ""
+msgstr "Mensaxes do sitio web"
 
 #. module: hr_course
 #: model:ir.model.fields,help:hr_course.field_hr_course__website_message_ids
 #: model:ir.model.fields,help:hr_course.field_hr_course_schedule__website_message_ids
+#, fuzzy
 msgid "Website communication history"
-msgstr ""
+msgstr "Historial de comunicación do sitio web"
 
 #. module: hr_course
 #. odoo-python
 #: code:addons/hr_course/models/hr_course_schedule.py:0
+#, fuzzy
 msgid "You cannot complete the course with pending results"
-msgstr ""
+msgstr "Non se pode finalizar o curso con resultados pendentes"
 
 #. module: hr_course
 #: model_terms:ir.ui.view,arch_db:hr_course.hr_course_schedule_form_view
+#, fuzzy
 msgid ""
 "You should set a course back to draft only if you cancelled it by mistake or"
 " if some of its information is incorrect. Do you want to continue?"
 msgstr ""
+"Só debería devolver un curso a borrador se o cancelou por erro ou se algunha "
+"da súa información é incorrecta. Quere continuar?"
