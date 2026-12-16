@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates>
+    <t
+        t-name="hr_job_hierarchy.HrJobHierarchyRenderer"
+        t-inherit="web_hierarchy.HierarchyRenderer"
+    >
+        <xpath expr="//div[hasclass('o_hierarchy_renderer')]" position="attributes">
+            <attribute
+                name="class"
+                add="flex-column align-items-center"
+                separator=" "
+            />
+        </xpath>
+    </t>
+</templates>
