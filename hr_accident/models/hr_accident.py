@@ -16,7 +16,6 @@ class HrAccident(models.Model):
     )
     employee_id = fields.Many2one(
         comodel_name="hr.employee",
-        string="Employee",
         required=True,
         tracking=True,
     )

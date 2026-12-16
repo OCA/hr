@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <odoo>
-    <record id="hr_accident_view_tree" model="ir.ui.view">
-        <field name="name">hr.accident.tree - hr_accident</field>
+    <record id="hr_accident_view_list" model="ir.ui.view">
+        <field name="name">hr.accident.list - hr_accident</field>
         <field name="model">hr.accident</field>
         <field name="arch" type="xml">
-            <tree>
+            <list>
                 <field name="name" />
                 <field name="employee_id" />
                 <field name="date" />
-            </tree>
+            </list>
         </field>
     </record>
 
@@ -40,11 +40,7 @@
                         </page>
                     </notebook>
                 </sheet>
-                <div class="oe_chatter">
-                    <field name="message_follower_ids" />
-                    <field name="activity_ids" />
-                    <field name="message_ids" />
-                </div>
+                <chatter />
             </form>
         </field>
     </record>
@@ -52,7 +48,7 @@
     <record id="hr_accident_action" model="ir.actions.act_window">
         <field name="name">Accidents</field>
         <field name="res_model">hr.accident</field>
-        <field name="view_mode">tree,form</field>
+        <field name="view_mode">list,form</field>
     </record>
 
     <menuitem
