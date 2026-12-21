@@ -43,9 +43,11 @@ class HrPersonalEquipment(models.Model):
         for line in self:
             qty = 0.0
             for move in line.move_ids.filtered(
-                lambda r, line=line: r.state == "done"
-                and not r.scrap_id
-                and line.product_id == r.product_id
+                lambda r, line=line: (
+                    r.state == "done"
+                    and not r.scrap_id
+                    and line.product_id == r.product_id
+                )
             ):
                 qty += move.product_uom._compute_quantity(
                     move.quantity, line.product_uom_id
