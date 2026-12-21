@@ -32,7 +32,9 @@ class StockPicking(models.Model):
                             )
                         )
                         for line in request_lines:
-                            if line.qty_delivered:
-                                if line.quantity <= line.qty_delivered:
-                                    line.validate_allocation()
+                            if (
+                                line.qty_delivered
+                                and line.quantity <= line.qty_delivered
+                            ):
+                                line.validate_allocation()
         return res

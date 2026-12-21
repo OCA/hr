@@ -35,9 +35,9 @@ class HrPersonalEquipment(models.Model):
 
     @api.depends(
         "move_ids.state",
-        "move_ids.scrap_id",
+        "move_ids.is_scrap",
         "move_ids.quantity",
-        "move_ids.product_uom",
+        "move_ids.uom_id",
     )
     def _compute_qty_delivered(self):
         for line in self:
@@ -45,13 +45,11 @@ class HrPersonalEquipment(models.Model):
             for move in line.move_ids.filtered(
                 lambda r, line=line: (
                     r.state == "done"
-                    and not r.scrap_id
+                    and not r.is_scrap
                     and line.product_id == r.product_id
                 )
             ):
-                qty += move.product_uom._compute_quantity(
-                    move.quantity, line.product_uom_id
-                )
+                qty += move.uom_id._compute_quantity(move.quantity, line.product_uom_id)
             line.qty_delivered = qty
 
     def _skip_procurement(self):
