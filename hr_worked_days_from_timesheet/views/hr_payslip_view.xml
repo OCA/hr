@@ -14,12 +14,12 @@
                             string="Import from Timesheets"
                             name="import_worked_days"
                             type="object"
-                            states="draft"
+                            invisible="state != 'draft'"
                         />
                     </div>
                 </group>
             </field>
-            <xpath expr="//sheet/notebook/page[1]/separator[1]" position="attributes">
+            <xpath expr="//separator[@name='worked']" position="attributes">
                 <attribute name="invisible">True</attribute>
             </xpath>
         </field>

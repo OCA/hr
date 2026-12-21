@@ -16,11 +16,12 @@ class TestComputeWorkdays(TransactionCase):
         super().setUp()
 
         self.company = self.env.ref("base.main_company")
-        self.user_admin = self.env.ref("base.partner_root")
+        self.env = self.env(context=dict(self.env.context, tracking_disable=True))
+        self.user_admin = self.env.ref("base.user_admin")
         self.timesheet_sheet = self.env["hr_timesheet.sheet"]
-        self.project_2 = self.env.ref("project.project_project_2")
+        self.project_2 = self.env["project.project"].create({"name": "Project 2"})
         hr_user_group = self.env.ref("hr.group_hr_user")
-        self.user_admin.user_id.groups_id = [(4, hr_user_group.id)]
+        self.user_admin.group_ids = [(4, hr_user_group.id)]
 
         # create user
         user_dict = {
@@ -52,20 +53,23 @@ class TestComputeWorkdays(TransactionCase):
         }
         self.employee2 = self.env["hr.employee"].create(employee_dict2)
 
-        # create Contract
-        contract_dict = {
-            "name": "Contract 1",
-            "employee_id": self.employee.id,
-            "wage": 10.0,
-        }
-        self.contract = self.env["hr.contract"].create(contract_dict)
-
-        contract_dict2 = {
-            "name": "Contract 1",
-            "employee_id": self.employee.id,
-            "wage": 15.0,
-        }
-        self.contract2 = self.env["hr.contract"].create(contract_dict2)
+        # Contracts: the version each employee gets on creation
+        self.contract = self.employee.version_id
+        self.contract.write(
+            {
+                "name": "Contract 1",
+                "wage": 10.0,
+                "contract_date_start": fields.Date.to_date(time.strftime("%Y-%m-01")),
+            }
+        )
+        self.contract2 = self.employee2.version_id
+        self.contract2.write(
+            {
+                "name": "Contract 2",
+                "wage": 15.0,
+                "contract_date_start": fields.Date.to_date(time.strftime("%Y-%m-01")),
+            }
+        )
 
         self.timesheet_sheet = self.timesheet_sheet.create(
             {
@@ -97,7 +101,7 @@ class TestComputeWorkdays(TransactionCase):
         )
 
         self.timesheet_sheet.action_timesheet_confirm()
-        self.timesheet_sheet.sudo().with_user(self.user_admin.id).with_context(
+        self.timesheet_sheet.sudo().with_user(self.user_admin).with_context(
             mail_track_log_only=True
         ).action_timesheet_done()
 

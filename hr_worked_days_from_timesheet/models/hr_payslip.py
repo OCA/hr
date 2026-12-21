@@ -4,7 +4,7 @@
 # Copyright 2017 Serpent Consulting Services Pvt. Ltd.
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html)
 
-from odoo import _, api, models
+from odoo import api, models
 from odoo.exceptions import UserError
 
 
@@ -22,7 +22,7 @@ class HrPayslip(models.Model):
         number_of_days = (date_to - date_from).days
         if number_of_hours > 0 and number_of_days > 0:
             return {
-                "name": _("Timesheet %s") % date_from_formatted,
+                "name": self.env._("Timesheet %s", date_from_formatted),
                 "number_of_hours": number_of_hours,
                 "number_of_days": number_of_days,
                 "contract_id": payslip.contract_id.id,
@@ -51,7 +51,7 @@ class HrPayslip(models.Model):
         for payslip in self:
             if not payslip.contract_id:
                 raise UserError(
-                    _("Contract is not defined for one or more payslips."),
+                    self.env._("Contract is not defined for one or more payslips."),
                 )
 
     @api.model
@@ -66,10 +66,11 @@ class HrPayslip(models.Model):
         timesheet_sheets = ts_model.search(criteria)
         if not timesheet_sheets:
             raise UserError(
-                _(
+                self.env._(
                     "Sorry, but there is no approved Timesheets for "
-                    "the entire Payslip period for user {}"
-                ).format(employee.name)
+                    "the entire Payslip period for user %s",
+                    employee.name,
+                )
             )
         return timesheet_sheets
 
