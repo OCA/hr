@@ -13,7 +13,7 @@ from odoo.tests.common import TransactionCase
 
 class TestComputeWorkdays(TransactionCase):
     def setUp(self):
-        super(TestComputeWorkdays, self).setUp()
+        super().setUp()
 
         self.company = self.env.ref("base.main_company")
         self.user_admin = self.env.ref("base.partner_root")
@@ -124,7 +124,6 @@ class TestComputeWorkdays(TransactionCase):
             payslip.import_worked_days()
 
     def test_get_timesheet_for_employee_warning(self):
-
         payslip_dict = {
             "employee_id": self.employee2.id,
             "contract_id": self.contract2.id,
