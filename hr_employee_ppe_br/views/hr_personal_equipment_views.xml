@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Escodoo
+     License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="hr_personal_equipment_form_view_ppe_br" model="ir.ui.view">
+        <field name="name">hr.personal.equipment.form (in hr_employee_ppe_br)</field>
+        <field name="model">hr.personal.equipment</field>
+        <field
+            name="inherit_id"
+            ref="hr_employee_ppe.hr_personal_equipment_form_view"
+        />
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='product_id']" position="after">
+                <field name="is_request_signed" invisible="1" />
+                <field
+                    name="lot_id"
+                    readonly="is_request_signed"
+                    invisible="not is_ppe"
+                />
+                <field name="ca_number_snapshot" readonly="1" invisible="not is_ppe" />
+                <field
+                    name="ca_expiration_date_snapshot"
+                    readonly="1"
+                    invisible="not is_ppe"
+                />
+            </xpath>
+        </field>
+    </record>
+</odoo>

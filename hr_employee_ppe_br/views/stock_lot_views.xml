@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Escodoo
+     License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="stock_lot_view_form_ca_ppe_br" model="ir.ui.view">
+        <field name="name">stock.production.lot.form (in hr_employee_ppe_br)</field>
+        <field name="model">stock.lot</field>
+        <field name="inherit_id" ref="stock.view_production_lot_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='ref']" position="after">
+                <field name="is_ca_expired" invisible="1" />
+                <field name="ca_document_filename" invisible="1" />
+                <separator string="CA certificate (PPE)" colspan="2" />
+                <div
+                    class="alert alert-danger"
+                    role="alert"
+                    colspan="2"
+                    invisible="not is_ca_expired"
+                >
+                    CA expired: this lot cannot be delivered.
+                </div>
+                <field name="ca_number" />
+                <field name="ca_expiration_date" />
+                <field name="ca_document" filename="ca_document_filename" />
+            </xpath>
+        </field>
+    </record>
+    <record id="stock_lot_view_list_ca_ppe_br" model="ir.ui.view">
+        <field name="name">stock.production.lot.list (in hr_employee_ppe_br)</field>
+        <field name="model">stock.lot</field>
+        <field name="inherit_id" ref="stock.view_production_lot_tree" />
+        <field name="arch" type="xml">
+            <xpath expr="//list" position="attributes">
+                <attribute name="decoration-danger">is_ca_expired</attribute>
+            </xpath>
+            <xpath expr="//field[@name='ref']" position="after">
+                <field name="ca_number" optional="show" />
+                <field name="ca_expiration_date" optional="show" />
+                <field name="is_ca_expired" column_invisible="True" />
+            </xpath>
+        </field>
+    </record>
+</odoo>
