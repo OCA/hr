@@ -1,0 +1,184 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* hr_employee_ppe_br
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-20 21:05+0000\n"
+"PO-Revision-Date: 2026-12-20 21:05+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: hr_employee_ppe_br
+#: model_terms:ir.ui.view,arch_db:hr_employee_ppe_br.hr_employee_ppe_br_report_template
+msgid "<span>Employee: </span>"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model_terms:ir.ui.view,arch_db:hr_employee_ppe_br.hr_employee_ppe_br_report_template
+msgid "<span>Signature date and time: </span>"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model_terms:ir.ui.view,arch_db:hr_employee_ppe_br.hr_employee_ppe_br_report_template
+msgid "<span>Signature:</span>"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model:ir.model,name:hr_employee_ppe_br.model_hr_personal_equipment
+msgid "Adds personal equipment information and allocation"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model_terms:ir.ui.view,arch_db:hr_employee_ppe_br.hr_employee_ppe_br_report_template
+msgid "CA"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model:ir.model.fields,field_description:hr_employee_ppe_br.field_hr_personal_equipment__ca_number_snapshot
+msgid "CA at delivery"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model:ir.model.fields,field_description:hr_employee_ppe_br.field_stock_lot__ca_document
+msgid "CA certificate (PDF or image)"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model_terms:ir.ui.view,arch_db:hr_employee_ppe_br.stock_lot_view_form_ca_ppe_br
+msgid "CA certificate (PPE)"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model:ir.model.fields,field_description:hr_employee_ppe_br.field_stock_lot__ca_document_filename
+msgid "CA certificate filename"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model:ir.model.fields,field_description:hr_employee_ppe_br.field_hr_personal_equipment__ca_expiration_date_snapshot
+msgid "CA expiration at delivery"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model:ir.model.fields,field_description:hr_employee_ppe_br.field_stock_lot__ca_expiration_date
+#: model_terms:ir.ui.view,arch_db:hr_employee_ppe_br.hr_employee_ppe_br_report_template
+msgid "CA expiration date"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#. odoo-python
+#: code:addons/hr_employee_ppe_br/models/hr_personal_equipment.py:0
+#: model:ir.model.fields,field_description:hr_employee_ppe_br.field_stock_lot__is_ca_expired
+msgid "CA expired"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model_terms:ir.ui.view,arch_db:hr_employee_ppe_br.stock_lot_view_form_ca_ppe_br
+msgid "CA expired: this lot cannot be delivered."
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model:ir.model.fields,field_description:hr_employee_ppe_br.field_stock_lot__ca_number
+msgid "CA number"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model:ir.model.fields,field_description:hr_employee_ppe_br.field_hr_personal_equipment_request__employee_signature
+msgid "Employee signature"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model:ir.model.fields,field_description:hr_employee_ppe_br.field_hr_personal_equipment__lot_id
+#: model_terms:ir.ui.view,arch_db:hr_employee_ppe_br.hr_employee_ppe_br_report_template
+msgid "Lot"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model:ir.model,name:hr_employee_ppe_br.model_stock_lot
+msgid "Lot/Serial"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model:ir.model,name:hr_employee_ppe_br.model_stock_move_line
+msgid "Product Moves (Stock Move Line)"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model:ir.model.fields,field_description:hr_employee_ppe_br.field_hr_personal_equipment__is_request_signed
+msgid "Request signed"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model_terms:ir.ui.view,arch_db:hr_employee_ppe_br.hr_personal_equipment_request_form_view_ppe_br
+msgid "Signature (NR-6)"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model:ir.model.fields,field_description:hr_employee_ppe_br.field_hr_personal_equipment_request__signature_date
+msgid "Signature date and time"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#. odoo-python
+#: code:addons/hr_employee_ppe_br/models/hr_personal_equipment.py:0
+msgid "The CA of lot %(lot)s expired on %(date)s."
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#. odoo-python
+#: code:addons/hr_employee_ppe_br/models/hr_personal_equipment.py:0
+msgid ""
+"The CA of lot %(lot)s expired on %(date)s. The PPE cannot be delivered with "
+"an expired CA."
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#. odoo-python
+#: code:addons/hr_employee_ppe_br/models/hr_personal_equipment.py:0
+msgid ""
+"The PPE %(product)s was delivered with more than one lot (%(lots)s). Split "
+"the delivery by lot so each CA can be recorded."
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#. odoo-python
+#: code:addons/hr_employee_ppe_br/models/hr_personal_equipment.py:0
+msgid ""
+"The equipment request %s is already signed by the employee and its delivered"
+" items cannot be changed."
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#. odoo-python
+#: code:addons/hr_employee_ppe_br/models/hr_personal_equipment.py:0
+msgid ""
+"The equipment request %s is already signed by the employee and no item can "
+"be added to it."
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#. odoo-python
+#: code:addons/hr_employee_ppe_br/models/stock_move_line.py:0
+msgid ""
+"The equipment request of this delivery is already signed by the employee; "
+"its lot cannot be changed in stock."
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#. odoo-python
+#: code:addons/hr_employee_ppe_br/models/hr_personal_equipment_request.py:0
+msgid ""
+"The request cannot be signed while these PPE lines are not delivered or have"
+" no lot: %s"
+msgstr ""
+
+#. module: hr_employee_ppe_br
+#: model:ir.model,name:hr_employee_ppe_br.model_hr_personal_equipment_request
+msgid "This model allows to create a personal equipment request"
+msgstr ""

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Escodoo
+     License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <!-- The replace below swaps the original signature row for the signature
+         block of this module, so it cannot be done with a plain insertion.
+         The high priority keeps this inheritance applied after other views. -->
+    <template
+        id="hr_employee_ppe_br_report_template"
+        inherit_id="hr_employee_ppe.hr_employee_ppe_report_template"
+        priority="110"
+    >
+        <xpath
+            expr="//tr[@t-foreach='doc.line_ids']/preceding-sibling::tr[1]/th[last()]"
+            position="after"
+        >
+            <th>Lot</th>
+            <th>CA</th>
+            <th>CA expiration date</th>
+        </xpath>
+        <xpath expr="//tr[@t-foreach='doc.line_ids']/td[last()]" position="after">
+            <td>
+                <t t-out="line.lot_id.name" />
+            </td>
+            <td>
+                <t t-out="line.ca_number_snapshot" />
+            </td>
+            <td>
+                <span t-field="line.ca_expiration_date_snapshot" />
+            </td>
+        </xpath>
+        <xpath expr="//div[hasclass('row')]" position="replace">
+            <div style="page-break-inside: avoid;">
+                <div class="row">
+                    <div class="col-6 text-left">
+                        <span>Employee: </span>
+                        <span t-out="doc.employee_id.name" />
+                    </div>
+                    <div class="col-6 text-right">
+                        <span>Signature date and time: </span>
+                        <span t-if="doc.signature_date" t-field="doc.signature_date" />
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12 text-left">
+                        <img
+                            t-if="doc.employee_signature"
+                            t-att-src="image_data_uri(doc.employee_signature)"
+                            style="max-height: 80px;"
+                        />
+                        <span>Signature:</span>
+                    </div>
+                </div>
+            </div>
+        </xpath>
+    </template>
+</odoo>
