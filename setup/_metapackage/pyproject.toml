@@ -1,0 +1,11 @@
+[project]
+name = "odoo-addons-oca-hr"
+version = "20.0.20261227.0"
+dependencies = [
+    "odoo-addon-hr_employee_firstname==20.0.*",
+]
+classifiers=[
+    "Programming Language :: Python",
+    "Framework :: Odoo",
+    "Framework :: Odoo :: 20.0",
+]
