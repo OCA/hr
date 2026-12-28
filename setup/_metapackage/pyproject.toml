@@ -1,8 +1,9 @@
 [project]
 name = "odoo-addons-oca-hr"
-version = "20.0.20261227.0"
+version = "20.0.20261228.0"
 dependencies = [
     "odoo-addon-hr_employee_firstname==20.0.*",
+    "odoo-addon-hr_employee_second_lastname==20.0.*",
 ]
 classifiers=[
     "Programming Language :: Python",
