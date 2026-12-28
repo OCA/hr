@@ -1,0 +1,23 @@
+.o_hierarchy_renderer {
+    .o_hierarchy_node_container {
+        .o_hierarchy_node {
+            .o_hierarchy_node_body {
+                height: auto;
+                min-height: 65px;
+            }
+
+            .o_hierarchy_node_header {
+                height: auto;
+                min-height: 30px;
+                padding-top: 0.4rem;
+                padding-bottom: 0.4rem;
+                line-height: 1.25;
+
+                .o_field_char {
+                    white-space: normal;
+                    overflow-wrap: anywhere;
+                }
+            }
+        }
+    }
+}

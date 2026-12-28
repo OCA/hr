@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Copyright 2026 Heliconia Solutions Pvt. Ltd. (https://www.heliconia.io)
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="hr_job_view_form_inherit_hierarchy" model="ir.ui.view">
+        <field name="name">hr.job.form.hierarchy</field>
+        <field name="model">hr.job</field>
+        <field name="inherit_id" ref="hr.view_hr_job_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//div[hasclass('oe_title')]" position="after">
+                <group name="job_hierarchy" string="Hierarchy">
+                    <group>
+                        <field name="parent_id" />
+                    </group>
+                    <group>
+                        <field name="child_ids" widget="many2many_tags" readonly="1" />
+                    </group>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="hr_job_view_search_inherit_hierarchy" model="ir.ui.view">
+        <field name="name">hr.job.search.hierarchy</field>
+        <field name="model">hr.job</field>
+        <field name="inherit_id" ref="hr.view_job_filter" />
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="inside">
+                <field name="parent_id" />
+                <filter
+                    name="group_parent"
+                    string="Reports To"
+                    context="{'group_by': 'parent_id'}"
+                />
+            </xpath>
+        </field>
+    </record>
+
+    <record id="hr_job_hierarchy_view_search" model="ir.ui.view">
+        <field name="name">hr.job.hierarchy.search</field>
+        <field name="model">hr.job</field>
+        <field name="inherit_id" ref="hr.view_job_filter" />
+        <field name="mode">primary</field>
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="inside">
+                <searchpanel view_types="hierarchy">
+                    <field name="department_id" enable_counters="1" />
+                    <field
+                        name="company_id"
+                        groups="base.group_multi_company"
+                        enable_counters="1"
+                    />
+                </searchpanel>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="hr_job_hierarchy_view_list" model="ir.ui.view">
+        <field name="name">hr.job.hierarchy.list</field>
+        <field name="model">hr.job</field>
+        <field name="arch" type="xml">
+            <list default_order="name">
+                <field name="name" />
+                <field name="parent_id" />
+                <field name="department_id" />
+                <field name="child_count" />
+                <field
+                    name="company_id"
+                    groups="base.group_multi_company"
+                    optional="show"
+                />
+            </list>
+        </field>
+    </record>
+
+    <record id="hr_job_hierarchy_view_hierarchy" model="ir.ui.view">
+        <field name="name">hr.job.hierarchy.view</field>
+        <field name="model">hr.job</field>
+        <field name="arch" type="xml">
+            <hierarchy
+                child_field="child_ids"
+                js_class="hr_job_hierarchy"
+                label="positions"
+                draggable="1"
+                default_order="name"
+            >
+                <field name="name" />
+                <field name="department_id" />
+                <field name="hierarchy_color" />
+                <field name="no_of_employee" />
+                <field name="employee_ids" />
+                <templates>
+                    <t t-name="hierarchy-box">
+                        <div
+                            t-attf-class="o_hierarchy_node_header d-flex justify-content-center align-items-center text-center fw-bold px-2 o_hierarchy_node_color_{{ record.hierarchy_color.raw_value }}"
+                        >
+                            <button
+                                class="btn btn-link p-0 text-reset fw-bold text-wrap"
+                                name="action_open_job"
+                                type="object"
+                            >
+                                <field name="name" />
+                            </button>
+                        </div>
+                        <div
+                            class="o_hierarchy_node_body d-flex flex-column align-items-center gap-2 p-3 text-center"
+                        >
+                            <div
+                                t-if="record.department_id.raw_value"
+                                class="text-muted small text-truncate w-100"
+                            >
+                                <i class="fa fa-building me-1" title="Department" />
+                                <field name="department_id" class="text-truncate" />
+                            </div>
+                            <div
+                                t-if="record.employee_ids.raw_value.length"
+                                class="pt-1"
+                            >
+                                <field
+                                    name="employee_ids"
+                                    widget="many2many_avatar_employee"
+                                />
+                            </div>
+                            <div class="w-100 border-top pt-2">
+                                <button
+                                    class="btn btn-link p-0 small"
+                                    name="action_open_employees"
+                                    type="object"
+                                >
+                                    <i class="fa fa-users me-1" title="Employees" />
+                                    <field name="no_of_employee" /> Employees
+                                </button>
+                            </div>
+                        </div>
+                    </t>
+                </templates>
+            </hierarchy>
+        </field>
+    </record>
+
+    <record id="hr_job_hierarchy_action" model="ir.actions.act_window">
+        <field name="name">Job Hierarchy</field>
+        <field name="res_model">hr.job</field>
+        <field name="view_mode">hierarchy,list,form</field>
+        <field name="search_view_id" ref="hr_job_hierarchy_view_search" />
+        <field
+            name="view_ids"
+            eval="[(5, 0, 0),
+            (0, 0, {'view_mode': 'hierarchy', 'view_id': ref('hr_job_hierarchy_view_hierarchy')}),
+            (0, 0, {'view_mode': 'list', 'view_id': ref('hr_job_hierarchy_view_list')}),
+            (0, 0, {'view_mode': 'form'})]"
+        />
+    </record>
+
+    <menuitem
+        id="menu_hr_job_hierarchy"
+        name="Job Hierarchy"
+        action="hr_job_hierarchy_action"
+        parent="hr.menu_config_recruitment"
+        sequence="2"
+    />
+</odoo>
