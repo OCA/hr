@@ -1,0 +1,40 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* hr_employee_middlename
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20260630\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-29 20:44+0000\n"
+"PO-Revision-Date: 2026-12-29 20:44+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: hr_employee_middlename
+#: model:ir.model,name:hr_employee_middlename.model_hr_employee_base
+msgid "Basic Employee"
+msgstr "Empleado básico"
+
+#. module: hr_employee_middlename
+#: model:ir.model,name:hr_employee_middlename.model_hr_employee
+msgid "Employee"
+msgstr "Empleado"
+
+#. module: hr_employee_middlename
+#: model:ir.model.fields,field_description:hr_employee_middlename.field_hr_employee__middlename
+#: model:ir.model.fields,field_description:hr_employee_middlename.field_hr_employee_base__middlename
+#: model:ir.model.fields,field_description:hr_employee_middlename.field_hr_employee_public__middlename
+msgid "Middle name"
+msgstr "Segundo nombre"
+
+#. module: hr_employee_middlename
+#. odoo-python
+#: code:addons/hr_employee_middlename/models/hr_employee.py:0
+msgid "No name set."
+msgstr "No se ha indicado ningún nombre."
