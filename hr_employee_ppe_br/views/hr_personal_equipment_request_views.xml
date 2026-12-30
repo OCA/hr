@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Escodoo
+     License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="hr_personal_equipment_request_form_view_ppe_br" model="ir.ui.view">
+        <field
+            name="name"
+        >hr.personal.equipment.request.form (in hr_employee_ppe_br)</field>
+        <field name="model">hr.personal.equipment.request</field>
+        <field
+            name="inherit_id"
+            ref="hr_personal_equipment_request.hr_personal_equipment_request_form_view"
+        />
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='observations']" position="after">
+                <page
+                    name="ppe_br_signature"
+                    string="Signature (NR-6)"
+                    invisible="not contains_ppe"
+                >
+                    <group>
+                        <field
+                            name="employee_signature"
+                            widget="signature"
+                            options="{'full_name': 'employee_id'}"
+                        />
+                        <field
+                            name="signature_date"
+                            invisible="not employee_signature"
+                        />
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>
