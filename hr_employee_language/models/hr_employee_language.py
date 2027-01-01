@@ -1,16 +1,22 @@
 # Copyright (C) 2017-Today: Odoo Community Association (OCA)
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl.html).
 
-from odoo import fields, models, tools
+from odoo import api, fields, models
 
 
 class HrEmployeeLanguage(models.Model):
     _name = "hr.employee.language"
     _description = "HR Employee Language"
 
-    name = fields.Selection(
-        tools.misc.scan_languages(), string="Language", required=True
-    )
+    @api.model
+    def _get_selection(self):
+        """Generate language selection from available languages in DB."""
+        # res.lang only holds a few hundred records
+        Lang = self.env["res.lang"].with_context(active_test=False)
+        langs = Lang.search([])  # pylint: disable=no-search-all
+        return [(lang.code, lang.name) for lang in langs]
+
+    name = fields.Selection(_get_selection, string="Language", required=True)
     description = fields.Char()
     employee_id = fields.Many2one("hr.employee", required=True)
     can_read = fields.Boolean(string="Read", default=True)
